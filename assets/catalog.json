@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "skill_version": "0.1.0-candidate",
+  "skill_version": "0.1.2-candidate",
   "operation": "catalog",
   "result": [
     {

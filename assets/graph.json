@@ -1,0 +1,2187 @@
+{
+  "schema_version": "1",
+  "skill_version": "0.1.2-candidate",
+  "operation": "graph",
+  "result": {
+    "vertices": [
+      {
+        "value": 0,
+        "bits": "000000",
+        "lines_bottom_to_top": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "kw": 2,
+        "name": "坤",
+        "unicode": "䷁",
+        "lower": "坤",
+        "upper": "坤",
+        "yang_count": 0,
+        "xiantian_index_0": 63
+      },
+      {
+        "value": 1,
+        "bits": "000001",
+        "lines_bottom_to_top": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "kw": 23,
+        "name": "剥",
+        "unicode": "䷖",
+        "lower": "坤",
+        "upper": "艮",
+        "yang_count": 1,
+        "xiantian_index_0": 62
+      },
+      {
+        "value": 2,
+        "bits": "000010",
+        "lines_bottom_to_top": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "kw": 8,
+        "name": "比",
+        "unicode": "䷇",
+        "lower": "坤",
+        "upper": "坎",
+        "yang_count": 1,
+        "xiantian_index_0": 61
+      },
+      {
+        "value": 3,
+        "bits": "000011",
+        "lines_bottom_to_top": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "kw": 20,
+        "name": "观",
+        "unicode": "䷓",
+        "lower": "坤",
+        "upper": "巽",
+        "yang_count": 2,
+        "xiantian_index_0": 60
+      },
+      {
+        "value": 4,
+        "bits": "000100",
+        "lines_bottom_to_top": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "kw": 16,
+        "name": "豫",
+        "unicode": "䷏",
+        "lower": "坤",
+        "upper": "震",
+        "yang_count": 1,
+        "xiantian_index_0": 59
+      },
+      {
+        "value": 5,
+        "bits": "000101",
+        "lines_bottom_to_top": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "kw": 35,
+        "name": "晋",
+        "unicode": "䷢",
+        "lower": "坤",
+        "upper": "离",
+        "yang_count": 2,
+        "xiantian_index_0": 58
+      },
+      {
+        "value": 6,
+        "bits": "000110",
+        "lines_bottom_to_top": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "kw": 45,
+        "name": "萃",
+        "unicode": "䷬",
+        "lower": "坤",
+        "upper": "兑",
+        "yang_count": 2,
+        "xiantian_index_0": 57
+      },
+      {
+        "value": 7,
+        "bits": "000111",
+        "lines_bottom_to_top": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "kw": 12,
+        "name": "否",
+        "unicode": "䷋",
+        "lower": "坤",
+        "upper": "乾",
+        "yang_count": 3,
+        "xiantian_index_0": 56
+      },
+      {
+        "value": 8,
+        "bits": "001000",
+        "lines_bottom_to_top": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "kw": 15,
+        "name": "谦",
+        "unicode": "䷎",
+        "lower": "艮",
+        "upper": "坤",
+        "yang_count": 1,
+        "xiantian_index_0": 55
+      },
+      {
+        "value": 9,
+        "bits": "001001",
+        "lines_bottom_to_top": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "kw": 52,
+        "name": "艮",
+        "unicode": "䷳",
+        "lower": "艮",
+        "upper": "艮",
+        "yang_count": 2,
+        "xiantian_index_0": 54
+      },
+      {
+        "value": 10,
+        "bits": "001010",
+        "lines_bottom_to_top": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "kw": 39,
+        "name": "蹇",
+        "unicode": "䷦",
+        "lower": "艮",
+        "upper": "坎",
+        "yang_count": 2,
+        "xiantian_index_0": 53
+      },
+      {
+        "value": 11,
+        "bits": "001011",
+        "lines_bottom_to_top": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "kw": 53,
+        "name": "渐",
+        "unicode": "䷴",
+        "lower": "艮",
+        "upper": "巽",
+        "yang_count": 3,
+        "xiantian_index_0": 52
+      },
+      {
+        "value": 12,
+        "bits": "001100",
+        "lines_bottom_to_top": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "kw": 62,
+        "name": "小过",
+        "unicode": "䷽",
+        "lower": "艮",
+        "upper": "震",
+        "yang_count": 2,
+        "xiantian_index_0": 51
+      },
+      {
+        "value": 13,
+        "bits": "001101",
+        "lines_bottom_to_top": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "kw": 56,
+        "name": "旅",
+        "unicode": "䷷",
+        "lower": "艮",
+        "upper": "离",
+        "yang_count": 3,
+        "xiantian_index_0": 50
+      },
+      {
+        "value": 14,
+        "bits": "001110",
+        "lines_bottom_to_top": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "kw": 31,
+        "name": "咸",
+        "unicode": "䷞",
+        "lower": "艮",
+        "upper": "兑",
+        "yang_count": 3,
+        "xiantian_index_0": 49
+      },
+      {
+        "value": 15,
+        "bits": "001111",
+        "lines_bottom_to_top": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "kw": 33,
+        "name": "遯",
+        "unicode": "䷠",
+        "lower": "艮",
+        "upper": "乾",
+        "yang_count": 4,
+        "xiantian_index_0": 48
+      },
+      {
+        "value": 16,
+        "bits": "010000",
+        "lines_bottom_to_top": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "kw": 7,
+        "name": "师",
+        "unicode": "䷆",
+        "lower": "坎",
+        "upper": "坤",
+        "yang_count": 1,
+        "xiantian_index_0": 47
+      },
+      {
+        "value": 17,
+        "bits": "010001",
+        "lines_bottom_to_top": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "kw": 4,
+        "name": "蒙",
+        "unicode": "䷃",
+        "lower": "坎",
+        "upper": "艮",
+        "yang_count": 2,
+        "xiantian_index_0": 46
+      },
+      {
+        "value": 18,
+        "bits": "010010",
+        "lines_bottom_to_top": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "kw": 29,
+        "name": "坎",
+        "unicode": "䷜",
+        "lower": "坎",
+        "upper": "坎",
+        "yang_count": 2,
+        "xiantian_index_0": 45
+      },
+      {
+        "value": 19,
+        "bits": "010011",
+        "lines_bottom_to_top": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "kw": 59,
+        "name": "涣",
+        "unicode": "䷺",
+        "lower": "坎",
+        "upper": "巽",
+        "yang_count": 3,
+        "xiantian_index_0": 44
+      },
+      {
+        "value": 20,
+        "bits": "010100",
+        "lines_bottom_to_top": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "kw": 40,
+        "name": "解",
+        "unicode": "䷧",
+        "lower": "坎",
+        "upper": "震",
+        "yang_count": 2,
+        "xiantian_index_0": 43
+      },
+      {
+        "value": 21,
+        "bits": "010101",
+        "lines_bottom_to_top": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "kw": 64,
+        "name": "未济",
+        "unicode": "䷿",
+        "lower": "坎",
+        "upper": "离",
+        "yang_count": 3,
+        "xiantian_index_0": 42
+      },
+      {
+        "value": 22,
+        "bits": "010110",
+        "lines_bottom_to_top": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "kw": 47,
+        "name": "困",
+        "unicode": "䷮",
+        "lower": "坎",
+        "upper": "兑",
+        "yang_count": 3,
+        "xiantian_index_0": 41
+      },
+      {
+        "value": 23,
+        "bits": "010111",
+        "lines_bottom_to_top": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "kw": 6,
+        "name": "讼",
+        "unicode": "䷅",
+        "lower": "坎",
+        "upper": "乾",
+        "yang_count": 4,
+        "xiantian_index_0": 40
+      },
+      {
+        "value": 24,
+        "bits": "011000",
+        "lines_bottom_to_top": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "kw": 46,
+        "name": "升",
+        "unicode": "䷭",
+        "lower": "巽",
+        "upper": "坤",
+        "yang_count": 2,
+        "xiantian_index_0": 39
+      },
+      {
+        "value": 25,
+        "bits": "011001",
+        "lines_bottom_to_top": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "kw": 18,
+        "name": "蛊",
+        "unicode": "䷑",
+        "lower": "巽",
+        "upper": "艮",
+        "yang_count": 3,
+        "xiantian_index_0": 38
+      },
+      {
+        "value": 26,
+        "bits": "011010",
+        "lines_bottom_to_top": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "kw": 48,
+        "name": "井",
+        "unicode": "䷯",
+        "lower": "巽",
+        "upper": "坎",
+        "yang_count": 3,
+        "xiantian_index_0": 37
+      },
+      {
+        "value": 27,
+        "bits": "011011",
+        "lines_bottom_to_top": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "kw": 57,
+        "name": "巽",
+        "unicode": "䷸",
+        "lower": "巽",
+        "upper": "巽",
+        "yang_count": 4,
+        "xiantian_index_0": 36
+      },
+      {
+        "value": 28,
+        "bits": "011100",
+        "lines_bottom_to_top": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "kw": 32,
+        "name": "恒",
+        "unicode": "䷟",
+        "lower": "巽",
+        "upper": "震",
+        "yang_count": 3,
+        "xiantian_index_0": 35
+      },
+      {
+        "value": 29,
+        "bits": "011101",
+        "lines_bottom_to_top": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "kw": 50,
+        "name": "鼎",
+        "unicode": "䷱",
+        "lower": "巽",
+        "upper": "离",
+        "yang_count": 4,
+        "xiantian_index_0": 34
+      },
+      {
+        "value": 30,
+        "bits": "011110",
+        "lines_bottom_to_top": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "kw": 28,
+        "name": "大过",
+        "unicode": "䷛",
+        "lower": "巽",
+        "upper": "兑",
+        "yang_count": 4,
+        "xiantian_index_0": 33
+      },
+      {
+        "value": 31,
+        "bits": "011111",
+        "lines_bottom_to_top": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "kw": 44,
+        "name": "姤",
+        "unicode": "䷫",
+        "lower": "巽",
+        "upper": "乾",
+        "yang_count": 5,
+        "xiantian_index_0": 32
+      },
+      {
+        "value": 32,
+        "bits": "100000",
+        "lines_bottom_to_top": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "kw": 24,
+        "name": "复",
+        "unicode": "䷗",
+        "lower": "震",
+        "upper": "坤",
+        "yang_count": 1,
+        "xiantian_index_0": 31
+      },
+      {
+        "value": 33,
+        "bits": "100001",
+        "lines_bottom_to_top": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "kw": 27,
+        "name": "颐",
+        "unicode": "䷚",
+        "lower": "震",
+        "upper": "艮",
+        "yang_count": 2,
+        "xiantian_index_0": 30
+      },
+      {
+        "value": 34,
+        "bits": "100010",
+        "lines_bottom_to_top": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "kw": 3,
+        "name": "屯",
+        "unicode": "䷂",
+        "lower": "震",
+        "upper": "坎",
+        "yang_count": 2,
+        "xiantian_index_0": 29
+      },
+      {
+        "value": 35,
+        "bits": "100011",
+        "lines_bottom_to_top": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "kw": 42,
+        "name": "益",
+        "unicode": "䷩",
+        "lower": "震",
+        "upper": "巽",
+        "yang_count": 3,
+        "xiantian_index_0": 28
+      },
+      {
+        "value": 36,
+        "bits": "100100",
+        "lines_bottom_to_top": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "kw": 51,
+        "name": "震",
+        "unicode": "䷲",
+        "lower": "震",
+        "upper": "震",
+        "yang_count": 2,
+        "xiantian_index_0": 27
+      },
+      {
+        "value": 37,
+        "bits": "100101",
+        "lines_bottom_to_top": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "kw": 21,
+        "name": "噬嗑",
+        "unicode": "䷔",
+        "lower": "震",
+        "upper": "离",
+        "yang_count": 3,
+        "xiantian_index_0": 26
+      },
+      {
+        "value": 38,
+        "bits": "100110",
+        "lines_bottom_to_top": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "kw": 17,
+        "name": "随",
+        "unicode": "䷐",
+        "lower": "震",
+        "upper": "兑",
+        "yang_count": 3,
+        "xiantian_index_0": 25
+      },
+      {
+        "value": 39,
+        "bits": "100111",
+        "lines_bottom_to_top": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "kw": 25,
+        "name": "无妄",
+        "unicode": "䷘",
+        "lower": "震",
+        "upper": "乾",
+        "yang_count": 4,
+        "xiantian_index_0": 24
+      },
+      {
+        "value": 40,
+        "bits": "101000",
+        "lines_bottom_to_top": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "kw": 36,
+        "name": "明夷",
+        "unicode": "䷣",
+        "lower": "离",
+        "upper": "坤",
+        "yang_count": 2,
+        "xiantian_index_0": 23
+      },
+      {
+        "value": 41,
+        "bits": "101001",
+        "lines_bottom_to_top": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "kw": 22,
+        "name": "贲",
+        "unicode": "䷕",
+        "lower": "离",
+        "upper": "艮",
+        "yang_count": 3,
+        "xiantian_index_0": 22
+      },
+      {
+        "value": 42,
+        "bits": "101010",
+        "lines_bottom_to_top": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "kw": 63,
+        "name": "既济",
+        "unicode": "䷾",
+        "lower": "离",
+        "upper": "坎",
+        "yang_count": 3,
+        "xiantian_index_0": 21
+      },
+      {
+        "value": 43,
+        "bits": "101011",
+        "lines_bottom_to_top": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "kw": 37,
+        "name": "家人",
+        "unicode": "䷤",
+        "lower": "离",
+        "upper": "巽",
+        "yang_count": 4,
+        "xiantian_index_0": 20
+      },
+      {
+        "value": 44,
+        "bits": "101100",
+        "lines_bottom_to_top": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "kw": 55,
+        "name": "丰",
+        "unicode": "䷶",
+        "lower": "离",
+        "upper": "震",
+        "yang_count": 3,
+        "xiantian_index_0": 19
+      },
+      {
+        "value": 45,
+        "bits": "101101",
+        "lines_bottom_to_top": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "kw": 30,
+        "name": "离",
+        "unicode": "䷝",
+        "lower": "离",
+        "upper": "离",
+        "yang_count": 4,
+        "xiantian_index_0": 18
+      },
+      {
+        "value": 46,
+        "bits": "101110",
+        "lines_bottom_to_top": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "kw": 49,
+        "name": "革",
+        "unicode": "䷰",
+        "lower": "离",
+        "upper": "兑",
+        "yang_count": 4,
+        "xiantian_index_0": 17
+      },
+      {
+        "value": 47,
+        "bits": "101111",
+        "lines_bottom_to_top": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "kw": 13,
+        "name": "同人",
+        "unicode": "䷌",
+        "lower": "离",
+        "upper": "乾",
+        "yang_count": 5,
+        "xiantian_index_0": 16
+      },
+      {
+        "value": 48,
+        "bits": "110000",
+        "lines_bottom_to_top": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "kw": 19,
+        "name": "临",
+        "unicode": "䷒",
+        "lower": "兑",
+        "upper": "坤",
+        "yang_count": 2,
+        "xiantian_index_0": 15
+      },
+      {
+        "value": 49,
+        "bits": "110001",
+        "lines_bottom_to_top": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "kw": 41,
+        "name": "损",
+        "unicode": "䷨",
+        "lower": "兑",
+        "upper": "艮",
+        "yang_count": 3,
+        "xiantian_index_0": 14
+      },
+      {
+        "value": 50,
+        "bits": "110010",
+        "lines_bottom_to_top": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "kw": 60,
+        "name": "节",
+        "unicode": "䷻",
+        "lower": "兑",
+        "upper": "坎",
+        "yang_count": 3,
+        "xiantian_index_0": 13
+      },
+      {
+        "value": 51,
+        "bits": "110011",
+        "lines_bottom_to_top": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "kw": 61,
+        "name": "中孚",
+        "unicode": "䷼",
+        "lower": "兑",
+        "upper": "巽",
+        "yang_count": 4,
+        "xiantian_index_0": 12
+      },
+      {
+        "value": 52,
+        "bits": "110100",
+        "lines_bottom_to_top": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "kw": 54,
+        "name": "归妹",
+        "unicode": "䷵",
+        "lower": "兑",
+        "upper": "震",
+        "yang_count": 3,
+        "xiantian_index_0": 11
+      },
+      {
+        "value": 53,
+        "bits": "110101",
+        "lines_bottom_to_top": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "kw": 38,
+        "name": "睽",
+        "unicode": "䷥",
+        "lower": "兑",
+        "upper": "离",
+        "yang_count": 4,
+        "xiantian_index_0": 10
+      },
+      {
+        "value": 54,
+        "bits": "110110",
+        "lines_bottom_to_top": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "kw": 58,
+        "name": "兑",
+        "unicode": "䷹",
+        "lower": "兑",
+        "upper": "兑",
+        "yang_count": 4,
+        "xiantian_index_0": 9
+      },
+      {
+        "value": 55,
+        "bits": "110111",
+        "lines_bottom_to_top": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "kw": 10,
+        "name": "履",
+        "unicode": "䷉",
+        "lower": "兑",
+        "upper": "乾",
+        "yang_count": 5,
+        "xiantian_index_0": 8
+      },
+      {
+        "value": 56,
+        "bits": "111000",
+        "lines_bottom_to_top": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "kw": 11,
+        "name": "泰",
+        "unicode": "䷊",
+        "lower": "乾",
+        "upper": "坤",
+        "yang_count": 3,
+        "xiantian_index_0": 7
+      },
+      {
+        "value": 57,
+        "bits": "111001",
+        "lines_bottom_to_top": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "kw": 26,
+        "name": "大畜",
+        "unicode": "䷙",
+        "lower": "乾",
+        "upper": "艮",
+        "yang_count": 4,
+        "xiantian_index_0": 6
+      },
+      {
+        "value": 58,
+        "bits": "111010",
+        "lines_bottom_to_top": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "kw": 5,
+        "name": "需",
+        "unicode": "䷄",
+        "lower": "乾",
+        "upper": "坎",
+        "yang_count": 4,
+        "xiantian_index_0": 5
+      },
+      {
+        "value": 59,
+        "bits": "111011",
+        "lines_bottom_to_top": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "kw": 9,
+        "name": "小畜",
+        "unicode": "䷈",
+        "lower": "乾",
+        "upper": "巽",
+        "yang_count": 5,
+        "xiantian_index_0": 4
+      },
+      {
+        "value": 60,
+        "bits": "111100",
+        "lines_bottom_to_top": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "kw": 34,
+        "name": "大壮",
+        "unicode": "䷡",
+        "lower": "乾",
+        "upper": "震",
+        "yang_count": 4,
+        "xiantian_index_0": 3
+      },
+      {
+        "value": 61,
+        "bits": "111101",
+        "lines_bottom_to_top": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "kw": 14,
+        "name": "大有",
+        "unicode": "䷍",
+        "lower": "乾",
+        "upper": "离",
+        "yang_count": 5,
+        "xiantian_index_0": 2
+      },
+      {
+        "value": 62,
+        "bits": "111110",
+        "lines_bottom_to_top": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "kw": 43,
+        "name": "夬",
+        "unicode": "䷪",
+        "lower": "乾",
+        "upper": "兑",
+        "yang_count": 5,
+        "xiantian_index_0": 1
+      },
+      {
+        "value": 63,
+        "bits": "111111",
+        "lines_bottom_to_top": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "kw": 1,
+        "name": "乾",
+        "unicode": "䷀",
+        "lower": "乾",
+        "upper": "乾",
+        "yang_count": 6,
+        "xiantian_index_0": 0
+      }
+    ],
+    "edges": [
+      {
+        "a": 0,
+        "b": 32,
+        "line": 1
+      },
+      {
+        "a": 0,
+        "b": 16,
+        "line": 2
+      },
+      {
+        "a": 0,
+        "b": 8,
+        "line": 3
+      },
+      {
+        "a": 0,
+        "b": 4,
+        "line": 4
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "line": 5
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "line": 6
+      },
+      {
+        "a": 1,
+        "b": 33,
+        "line": 1
+      },
+      {
+        "a": 1,
+        "b": 17,
+        "line": 2
+      },
+      {
+        "a": 1,
+        "b": 9,
+        "line": 3
+      },
+      {
+        "a": 1,
+        "b": 5,
+        "line": 4
+      },
+      {
+        "a": 1,
+        "b": 3,
+        "line": 5
+      },
+      {
+        "a": 2,
+        "b": 34,
+        "line": 1
+      },
+      {
+        "a": 2,
+        "b": 18,
+        "line": 2
+      },
+      {
+        "a": 2,
+        "b": 10,
+        "line": 3
+      },
+      {
+        "a": 2,
+        "b": 6,
+        "line": 4
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "line": 6
+      },
+      {
+        "a": 3,
+        "b": 35,
+        "line": 1
+      },
+      {
+        "a": 3,
+        "b": 19,
+        "line": 2
+      },
+      {
+        "a": 3,
+        "b": 11,
+        "line": 3
+      },
+      {
+        "a": 3,
+        "b": 7,
+        "line": 4
+      },
+      {
+        "a": 4,
+        "b": 36,
+        "line": 1
+      },
+      {
+        "a": 4,
+        "b": 20,
+        "line": 2
+      },
+      {
+        "a": 4,
+        "b": 12,
+        "line": 3
+      },
+      {
+        "a": 4,
+        "b": 6,
+        "line": 5
+      },
+      {
+        "a": 4,
+        "b": 5,
+        "line": 6
+      },
+      {
+        "a": 5,
+        "b": 37,
+        "line": 1
+      },
+      {
+        "a": 5,
+        "b": 21,
+        "line": 2
+      },
+      {
+        "a": 5,
+        "b": 13,
+        "line": 3
+      },
+      {
+        "a": 5,
+        "b": 7,
+        "line": 5
+      },
+      {
+        "a": 6,
+        "b": 38,
+        "line": 1
+      },
+      {
+        "a": 6,
+        "b": 22,
+        "line": 2
+      },
+      {
+        "a": 6,
+        "b": 14,
+        "line": 3
+      },
+      {
+        "a": 6,
+        "b": 7,
+        "line": 6
+      },
+      {
+        "a": 7,
+        "b": 39,
+        "line": 1
+      },
+      {
+        "a": 7,
+        "b": 23,
+        "line": 2
+      },
+      {
+        "a": 7,
+        "b": 15,
+        "line": 3
+      },
+      {
+        "a": 8,
+        "b": 40,
+        "line": 1
+      },
+      {
+        "a": 8,
+        "b": 24,
+        "line": 2
+      },
+      {
+        "a": 8,
+        "b": 12,
+        "line": 4
+      },
+      {
+        "a": 8,
+        "b": 10,
+        "line": 5
+      },
+      {
+        "a": 8,
+        "b": 9,
+        "line": 6
+      },
+      {
+        "a": 9,
+        "b": 41,
+        "line": 1
+      },
+      {
+        "a": 9,
+        "b": 25,
+        "line": 2
+      },
+      {
+        "a": 9,
+        "b": 13,
+        "line": 4
+      },
+      {
+        "a": 9,
+        "b": 11,
+        "line": 5
+      },
+      {
+        "a": 10,
+        "b": 42,
+        "line": 1
+      },
+      {
+        "a": 10,
+        "b": 26,
+        "line": 2
+      },
+      {
+        "a": 10,
+        "b": 14,
+        "line": 4
+      },
+      {
+        "a": 10,
+        "b": 11,
+        "line": 6
+      },
+      {
+        "a": 11,
+        "b": 43,
+        "line": 1
+      },
+      {
+        "a": 11,
+        "b": 27,
+        "line": 2
+      },
+      {
+        "a": 11,
+        "b": 15,
+        "line": 4
+      },
+      {
+        "a": 12,
+        "b": 44,
+        "line": 1
+      },
+      {
+        "a": 12,
+        "b": 28,
+        "line": 2
+      },
+      {
+        "a": 12,
+        "b": 14,
+        "line": 5
+      },
+      {
+        "a": 12,
+        "b": 13,
+        "line": 6
+      },
+      {
+        "a": 13,
+        "b": 45,
+        "line": 1
+      },
+      {
+        "a": 13,
+        "b": 29,
+        "line": 2
+      },
+      {
+        "a": 13,
+        "b": 15,
+        "line": 5
+      },
+      {
+        "a": 14,
+        "b": 46,
+        "line": 1
+      },
+      {
+        "a": 14,
+        "b": 30,
+        "line": 2
+      },
+      {
+        "a": 14,
+        "b": 15,
+        "line": 6
+      },
+      {
+        "a": 15,
+        "b": 47,
+        "line": 1
+      },
+      {
+        "a": 15,
+        "b": 31,
+        "line": 2
+      },
+      {
+        "a": 16,
+        "b": 48,
+        "line": 1
+      },
+      {
+        "a": 16,
+        "b": 24,
+        "line": 3
+      },
+      {
+        "a": 16,
+        "b": 20,
+        "line": 4
+      },
+      {
+        "a": 16,
+        "b": 18,
+        "line": 5
+      },
+      {
+        "a": 16,
+        "b": 17,
+        "line": 6
+      },
+      {
+        "a": 17,
+        "b": 49,
+        "line": 1
+      },
+      {
+        "a": 17,
+        "b": 25,
+        "line": 3
+      },
+      {
+        "a": 17,
+        "b": 21,
+        "line": 4
+      },
+      {
+        "a": 17,
+        "b": 19,
+        "line": 5
+      },
+      {
+        "a": 18,
+        "b": 50,
+        "line": 1
+      },
+      {
+        "a": 18,
+        "b": 26,
+        "line": 3
+      },
+      {
+        "a": 18,
+        "b": 22,
+        "line": 4
+      },
+      {
+        "a": 18,
+        "b": 19,
+        "line": 6
+      },
+      {
+        "a": 19,
+        "b": 51,
+        "line": 1
+      },
+      {
+        "a": 19,
+        "b": 27,
+        "line": 3
+      },
+      {
+        "a": 19,
+        "b": 23,
+        "line": 4
+      },
+      {
+        "a": 20,
+        "b": 52,
+        "line": 1
+      },
+      {
+        "a": 20,
+        "b": 28,
+        "line": 3
+      },
+      {
+        "a": 20,
+        "b": 22,
+        "line": 5
+      },
+      {
+        "a": 20,
+        "b": 21,
+        "line": 6
+      },
+      {
+        "a": 21,
+        "b": 53,
+        "line": 1
+      },
+      {
+        "a": 21,
+        "b": 29,
+        "line": 3
+      },
+      {
+        "a": 21,
+        "b": 23,
+        "line": 5
+      },
+      {
+        "a": 22,
+        "b": 54,
+        "line": 1
+      },
+      {
+        "a": 22,
+        "b": 30,
+        "line": 3
+      },
+      {
+        "a": 22,
+        "b": 23,
+        "line": 6
+      },
+      {
+        "a": 23,
+        "b": 55,
+        "line": 1
+      },
+      {
+        "a": 23,
+        "b": 31,
+        "line": 3
+      },
+      {
+        "a": 24,
+        "b": 56,
+        "line": 1
+      },
+      {
+        "a": 24,
+        "b": 28,
+        "line": 4
+      },
+      {
+        "a": 24,
+        "b": 26,
+        "line": 5
+      },
+      {
+        "a": 24,
+        "b": 25,
+        "line": 6
+      },
+      {
+        "a": 25,
+        "b": 57,
+        "line": 1
+      },
+      {
+        "a": 25,
+        "b": 29,
+        "line": 4
+      },
+      {
+        "a": 25,
+        "b": 27,
+        "line": 5
+      },
+      {
+        "a": 26,
+        "b": 58,
+        "line": 1
+      },
+      {
+        "a": 26,
+        "b": 30,
+        "line": 4
+      },
+      {
+        "a": 26,
+        "b": 27,
+        "line": 6
+      },
+      {
+        "a": 27,
+        "b": 59,
+        "line": 1
+      },
+      {
+        "a": 27,
+        "b": 31,
+        "line": 4
+      },
+      {
+        "a": 28,
+        "b": 60,
+        "line": 1
+      },
+      {
+        "a": 28,
+        "b": 30,
+        "line": 5
+      },
+      {
+        "a": 28,
+        "b": 29,
+        "line": 6
+      },
+      {
+        "a": 29,
+        "b": 61,
+        "line": 1
+      },
+      {
+        "a": 29,
+        "b": 31,
+        "line": 5
+      },
+      {
+        "a": 30,
+        "b": 62,
+        "line": 1
+      },
+      {
+        "a": 30,
+        "b": 31,
+        "line": 6
+      },
+      {
+        "a": 31,
+        "b": 63,
+        "line": 1
+      },
+      {
+        "a": 32,
+        "b": 48,
+        "line": 2
+      },
+      {
+        "a": 32,
+        "b": 40,
+        "line": 3
+      },
+      {
+        "a": 32,
+        "b": 36,
+        "line": 4
+      },
+      {
+        "a": 32,
+        "b": 34,
+        "line": 5
+      },
+      {
+        "a": 32,
+        "b": 33,
+        "line": 6
+      },
+      {
+        "a": 33,
+        "b": 49,
+        "line": 2
+      },
+      {
+        "a": 33,
+        "b": 41,
+        "line": 3
+      },
+      {
+        "a": 33,
+        "b": 37,
+        "line": 4
+      },
+      {
+        "a": 33,
+        "b": 35,
+        "line": 5
+      },
+      {
+        "a": 34,
+        "b": 50,
+        "line": 2
+      },
+      {
+        "a": 34,
+        "b": 42,
+        "line": 3
+      },
+      {
+        "a": 34,
+        "b": 38,
+        "line": 4
+      },
+      {
+        "a": 34,
+        "b": 35,
+        "line": 6
+      },
+      {
+        "a": 35,
+        "b": 51,
+        "line": 2
+      },
+      {
+        "a": 35,
+        "b": 43,
+        "line": 3
+      },
+      {
+        "a": 35,
+        "b": 39,
+        "line": 4
+      },
+      {
+        "a": 36,
+        "b": 52,
+        "line": 2
+      },
+      {
+        "a": 36,
+        "b": 44,
+        "line": 3
+      },
+      {
+        "a": 36,
+        "b": 38,
+        "line": 5
+      },
+      {
+        "a": 36,
+        "b": 37,
+        "line": 6
+      },
+      {
+        "a": 37,
+        "b": 53,
+        "line": 2
+      },
+      {
+        "a": 37,
+        "b": 45,
+        "line": 3
+      },
+      {
+        "a": 37,
+        "b": 39,
+        "line": 5
+      },
+      {
+        "a": 38,
+        "b": 54,
+        "line": 2
+      },
+      {
+        "a": 38,
+        "b": 46,
+        "line": 3
+      },
+      {
+        "a": 38,
+        "b": 39,
+        "line": 6
+      },
+      {
+        "a": 39,
+        "b": 55,
+        "line": 2
+      },
+      {
+        "a": 39,
+        "b": 47,
+        "line": 3
+      },
+      {
+        "a": 40,
+        "b": 56,
+        "line": 2
+      },
+      {
+        "a": 40,
+        "b": 44,
+        "line": 4
+      },
+      {
+        "a": 40,
+        "b": 42,
+        "line": 5
+      },
+      {
+        "a": 40,
+        "b": 41,
+        "line": 6
+      },
+      {
+        "a": 41,
+        "b": 57,
+        "line": 2
+      },
+      {
+        "a": 41,
+        "b": 45,
+        "line": 4
+      },
+      {
+        "a": 41,
+        "b": 43,
+        "line": 5
+      },
+      {
+        "a": 42,
+        "b": 58,
+        "line": 2
+      },
+      {
+        "a": 42,
+        "b": 46,
+        "line": 4
+      },
+      {
+        "a": 42,
+        "b": 43,
+        "line": 6
+      },
+      {
+        "a": 43,
+        "b": 59,
+        "line": 2
+      },
+      {
+        "a": 43,
+        "b": 47,
+        "line": 4
+      },
+      {
+        "a": 44,
+        "b": 60,
+        "line": 2
+      },
+      {
+        "a": 44,
+        "b": 46,
+        "line": 5
+      },
+      {
+        "a": 44,
+        "b": 45,
+        "line": 6
+      },
+      {
+        "a": 45,
+        "b": 61,
+        "line": 2
+      },
+      {
+        "a": 45,
+        "b": 47,
+        "line": 5
+      },
+      {
+        "a": 46,
+        "b": 62,
+        "line": 2
+      },
+      {
+        "a": 46,
+        "b": 47,
+        "line": 6
+      },
+      {
+        "a": 47,
+        "b": 63,
+        "line": 2
+      },
+      {
+        "a": 48,
+        "b": 56,
+        "line": 3
+      },
+      {
+        "a": 48,
+        "b": 52,
+        "line": 4
+      },
+      {
+        "a": 48,
+        "b": 50,
+        "line": 5
+      },
+      {
+        "a": 48,
+        "b": 49,
+        "line": 6
+      },
+      {
+        "a": 49,
+        "b": 57,
+        "line": 3
+      },
+      {
+        "a": 49,
+        "b": 53,
+        "line": 4
+      },
+      {
+        "a": 49,
+        "b": 51,
+        "line": 5
+      },
+      {
+        "a": 50,
+        "b": 58,
+        "line": 3
+      },
+      {
+        "a": 50,
+        "b": 54,
+        "line": 4
+      },
+      {
+        "a": 50,
+        "b": 51,
+        "line": 6
+      },
+      {
+        "a": 51,
+        "b": 59,
+        "line": 3
+      },
+      {
+        "a": 51,
+        "b": 55,
+        "line": 4
+      },
+      {
+        "a": 52,
+        "b": 60,
+        "line": 3
+      },
+      {
+        "a": 52,
+        "b": 54,
+        "line": 5
+      },
+      {
+        "a": 52,
+        "b": 53,
+        "line": 6
+      },
+      {
+        "a": 53,
+        "b": 61,
+        "line": 3
+      },
+      {
+        "a": 53,
+        "b": 55,
+        "line": 5
+      },
+      {
+        "a": 54,
+        "b": 62,
+        "line": 3
+      },
+      {
+        "a": 54,
+        "b": 55,
+        "line": 6
+      },
+      {
+        "a": 55,
+        "b": 63,
+        "line": 3
+      },
+      {
+        "a": 56,
+        "b": 60,
+        "line": 4
+      },
+      {
+        "a": 56,
+        "b": 58,
+        "line": 5
+      },
+      {
+        "a": 56,
+        "b": 57,
+        "line": 6
+      },
+      {
+        "a": 57,
+        "b": 61,
+        "line": 4
+      },
+      {
+        "a": 57,
+        "b": 59,
+        "line": 5
+      },
+      {
+        "a": 58,
+        "b": 62,
+        "line": 4
+      },
+      {
+        "a": 58,
+        "b": 59,
+        "line": 6
+      },
+      {
+        "a": 59,
+        "b": 63,
+        "line": 4
+      },
+      {
+        "a": 60,
+        "b": 62,
+        "line": 5
+      },
+      {
+        "a": 60,
+        "b": 61,
+        "line": 6
+      },
+      {
+        "a": 61,
+        "b": 63,
+        "line": 5
+      },
+      {
+        "a": 62,
+        "b": 63,
+        "line": 6
+      }
+    ]
+  }
+}

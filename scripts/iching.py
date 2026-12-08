@@ -7,7 +7,7 @@ import re
 import sys
 from pathlib import Path
 
-VERSION = '0.1.0-candidate'
+VERSION = '0.1.2-candidate'
 TRI = ('坤','艮','坎','巽','震','离','兑','乾')  # integer 0..7, bottom first
 KW_NAMES = '乾 坤 屯 蒙 需 讼 师 比 小畜 履 泰 否 同人 大有 谦 豫 随 蛊 临 观 噬嗑 贲 剥 复 无妄 大畜 颐 大过 坎 离 咸 恒 遯 大壮 晋 明夷 家人 睽 蹇 解 损 益 夬 姤 萃 升 困 井 革 鼎 震 艮 渐 归妹 丰 旅 巽 兑 涣 节 中孚 小过 既济 未济'.split()
 # Traditional upper/lower trigram lookup, in received King Wen order.
@@ -78,7 +78,9 @@ def circle(v):
     return {'angle_deg_ccw_from_right':degree%360,'south_at_top':True}
 def record(v): return dict(basic(v),**PALACE_BY_V[v],square=square(v),circle=circle(v))
 def inspect(v): return {'hexagram':record(v),'cuo':record(cuo(v)),'zong':record(zong(v)),'hu':record(hu(v)),'hu_orbit':orbit(v),'single_line_neighbors':[{'line':i,'hexagram':record(change(v,[i]))} for i in range(1,7)]}
-def sequence(order): return [record(v) for v in (KW if order=='king-wen' else range(63,-1,-1))]
+def sequence(order):
+    if order not in ('king-wen','xiantian'): raise ValueError('order must be king-wen or xiantian')
+    return [record(v) for v in (KW if order=='king-wen' else range(63,-1,-1))]
 def pairs():
     return [{'first':basic(a),'second':basic(b),'primary_relation':'zong' if zong(a)==b else 'cuo','is_cuo':cuo(a)==b,'is_zong':zong(a)==b} for a,b in zip(KW[::2],KW[1::2])]
 def generation(): return [{'depth':n,'states':[format(v,f'0{n}b') if n else '' for v in range((1<<n)-1,-1,-1)]} for n in range(7)]

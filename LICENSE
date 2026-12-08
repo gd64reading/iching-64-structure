@@ -22,3 +22,5 @@ SOFTWARE.
 
 Upstream Apple macOS font subsets are not covered by this license and are not
 included in this skill. SVGs use system fallback font declarations only.
+
+New Python adaptation, tests, and viewer contributions are offered under the same MIT terms to the extent the contributors hold applicable rights. No separate ownership of upstream code or ancient source material is asserted.

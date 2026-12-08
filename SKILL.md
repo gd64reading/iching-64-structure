@@ -4,7 +4,7 @@ description: Deterministically calculate and validate I Ching (Yijing) 64 hexagr
 license: MIT
 compatibility: Python 3.9+ standard library; UTF-8 terminal recommended. No network access or external Python packages required for calculations and SVG export.
 metadata:
-  version: "0.1.0-candidate"
+  version: "0.1.2-candidate"
   status: "CANDIDATE_NOT_INSTALLED"
   provenance: "jianxinss/iching-64-motion; adapted independently in Python"
 ---
@@ -20,7 +20,7 @@ metadata:
 1. 先确定用户请求的输入命名空间及爻序；不确定时询问或明确标记歧义。以 `references/DEFINITIONS.md` 为本包内部计算合同。
 2. 使用本目录下 `scripts/iching.py` 计算，不依赖 LLM 心算；从技能根目录运行下列命令（Windows 可用 `py -3` 代替 `python`）。
 3. 检查退出码。非零表示失败；不得用猜测填补。读取 JSON 的 `result`，输出必要字段、输入及口径，保留计算版本。
-4. 输出图形时用 `scripts/render_svg.py`，输出动画事件时用 `scripts/animation_plan.py`。静态 SVG 与事件计划不是成片。
+4. 输出图形时用 `scripts/render_svg.py`，输出动画事件时用 `scripts/animation_plan.py`。静态 SVG 与事件计划不是成片。SVG 默认不覆盖同名文件，明确授权后才使用 `--overwrite`；无中文字体时使用 `--ascii`。Q6 SVG 采用精确邻接矩阵和独立六邻卦图。可选 Three.js 模块详见 `viewer/README.md`，不属于 Python 核心依赖。
 5. 对正式工程交付、跨编码转换或批量计算，先运行 `python -m unittest discover -s tests -v`，并遵从目标工程的实际 CURRENT/STATUS、数据合同和审计流程。
 
 ## 输入规范
@@ -72,3 +72,6 @@ SVG mode: `generation`, `square`, `circle`, `pairs`, `orbit`, `hypercube`, `sequ
 - `assets/catalog.json`：生成的64卦机器可读目录。
 - `assets/animation-plan.json`：七章动画事件数据；可供下游 Remotion 或其他 renderer 消费。
 - `tests/`：回归测试；`TEST_REPORT.md`：本次实际执行结果。
+
+- `assets/graph.json`：Python 生成的64顶点、192无向边。
+- `viewer/`：可选 Three.js 交互投影及精确邻卦清单；真实 WebGL 验收需在目标环境完成。

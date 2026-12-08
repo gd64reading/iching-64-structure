@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "skill_version": "0.1.0-candidate",
+  "skill_version": "0.1.2-candidate",
   "time_unit": "ms",
   "timing_note": "relative to chapter start; chosen illustrative intervals, not upstream film timing",
   "chapters": [
