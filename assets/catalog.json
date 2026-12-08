@@ -1,0 +1,2055 @@
+{
+  "schema_version": "1",
+  "skill_version": "0.1.0-candidate",
+  "operation": "catalog",
+  "result": [
+    {
+      "value": 0,
+      "bits": "000000",
+      "lines_bottom_to_top": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kw": 2,
+      "name": "坤",
+      "unicode": "䷁",
+      "lower": "坤",
+      "upper": "坤",
+      "yang_count": 0,
+      "xiantian_index_0": 63,
+      "palace": "坤",
+      "stage": "本宫",
+      "shi": 6,
+      "ying": 3,
+      "palace_element": "土",
+      "square": {
+        "row_0_top": 0,
+        "col_0_left": 0
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 272.8125,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 1,
+      "bits": "000001",
+      "lines_bottom_to_top": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "kw": 23,
+      "name": "剥",
+      "unicode": "䷖",
+      "lower": "坤",
+      "upper": "艮",
+      "yang_count": 1,
+      "xiantian_index_0": 62,
+      "palace": "乾",
+      "stage": "五世",
+      "shi": 5,
+      "ying": 2,
+      "palace_element": "金",
+      "square": {
+        "row_0_top": 0,
+        "col_0_left": 1
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 278.4375,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 2,
+      "bits": "000010",
+      "lines_bottom_to_top": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "kw": 8,
+      "name": "比",
+      "unicode": "䷇",
+      "lower": "坤",
+      "upper": "坎",
+      "yang_count": 1,
+      "xiantian_index_0": 61,
+      "palace": "坤",
+      "stage": "归魂",
+      "shi": 3,
+      "ying": 6,
+      "palace_element": "土",
+      "square": {
+        "row_0_top": 0,
+        "col_0_left": 2
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 284.0625,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 3,
+      "bits": "000011",
+      "lines_bottom_to_top": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "kw": 20,
+      "name": "观",
+      "unicode": "䷓",
+      "lower": "坤",
+      "upper": "巽",
+      "yang_count": 2,
+      "xiantian_index_0": 60,
+      "palace": "乾",
+      "stage": "四世",
+      "shi": 4,
+      "ying": 1,
+      "palace_element": "金",
+      "square": {
+        "row_0_top": 0,
+        "col_0_left": 3
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 289.6875,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 4,
+      "bits": "000100",
+      "lines_bottom_to_top": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "kw": 16,
+      "name": "豫",
+      "unicode": "䷏",
+      "lower": "坤",
+      "upper": "震",
+      "yang_count": 1,
+      "xiantian_index_0": 59,
+      "palace": "震",
+      "stage": "一世",
+      "shi": 1,
+      "ying": 4,
+      "palace_element": "木",
+      "square": {
+        "row_0_top": 0,
+        "col_0_left": 4
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 295.3125,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 5,
+      "bits": "000101",
+      "lines_bottom_to_top": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "kw": 35,
+      "name": "晋",
+      "unicode": "䷢",
+      "lower": "坤",
+      "upper": "离",
+      "yang_count": 2,
+      "xiantian_index_0": 58,
+      "palace": "乾",
+      "stage": "游魂",
+      "shi": 4,
+      "ying": 1,
+      "palace_element": "金",
+      "square": {
+        "row_0_top": 0,
+        "col_0_left": 5
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 300.9375,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 6,
+      "bits": "000110",
+      "lines_bottom_to_top": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "kw": 45,
+      "name": "萃",
+      "unicode": "䷬",
+      "lower": "坤",
+      "upper": "兑",
+      "yang_count": 2,
+      "xiantian_index_0": 57,
+      "palace": "兑",
+      "stage": "二世",
+      "shi": 2,
+      "ying": 5,
+      "palace_element": "金",
+      "square": {
+        "row_0_top": 0,
+        "col_0_left": 6
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 306.5625,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 7,
+      "bits": "000111",
+      "lines_bottom_to_top": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "kw": 12,
+      "name": "否",
+      "unicode": "䷋",
+      "lower": "坤",
+      "upper": "乾",
+      "yang_count": 3,
+      "xiantian_index_0": 56,
+      "palace": "乾",
+      "stage": "三世",
+      "shi": 3,
+      "ying": 6,
+      "palace_element": "金",
+      "square": {
+        "row_0_top": 0,
+        "col_0_left": 7
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 312.1875,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 8,
+      "bits": "001000",
+      "lines_bottom_to_top": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "kw": 15,
+      "name": "谦",
+      "unicode": "䷎",
+      "lower": "艮",
+      "upper": "坤",
+      "yang_count": 1,
+      "xiantian_index_0": 55,
+      "palace": "兑",
+      "stage": "五世",
+      "shi": 5,
+      "ying": 2,
+      "palace_element": "金",
+      "square": {
+        "row_0_top": 1,
+        "col_0_left": 0
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 317.8125,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 9,
+      "bits": "001001",
+      "lines_bottom_to_top": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "kw": 52,
+      "name": "艮",
+      "unicode": "䷳",
+      "lower": "艮",
+      "upper": "艮",
+      "yang_count": 2,
+      "xiantian_index_0": 54,
+      "palace": "艮",
+      "stage": "本宫",
+      "shi": 6,
+      "ying": 3,
+      "palace_element": "土",
+      "square": {
+        "row_0_top": 1,
+        "col_0_left": 1
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 323.4375,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 10,
+      "bits": "001010",
+      "lines_bottom_to_top": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "kw": 39,
+      "name": "蹇",
+      "unicode": "䷦",
+      "lower": "艮",
+      "upper": "坎",
+      "yang_count": 2,
+      "xiantian_index_0": 53,
+      "palace": "兑",
+      "stage": "四世",
+      "shi": 4,
+      "ying": 1,
+      "palace_element": "金",
+      "square": {
+        "row_0_top": 1,
+        "col_0_left": 2
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 329.0625,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 11,
+      "bits": "001011",
+      "lines_bottom_to_top": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "kw": 53,
+      "name": "渐",
+      "unicode": "䷴",
+      "lower": "艮",
+      "upper": "巽",
+      "yang_count": 3,
+      "xiantian_index_0": 52,
+      "palace": "艮",
+      "stage": "归魂",
+      "shi": 3,
+      "ying": 6,
+      "palace_element": "土",
+      "square": {
+        "row_0_top": 1,
+        "col_0_left": 3
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 334.6875,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 12,
+      "bits": "001100",
+      "lines_bottom_to_top": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "kw": 62,
+      "name": "小过",
+      "unicode": "䷽",
+      "lower": "艮",
+      "upper": "震",
+      "yang_count": 2,
+      "xiantian_index_0": 51,
+      "palace": "兑",
+      "stage": "游魂",
+      "shi": 4,
+      "ying": 1,
+      "palace_element": "金",
+      "square": {
+        "row_0_top": 1,
+        "col_0_left": 4
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 340.3125,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 13,
+      "bits": "001101",
+      "lines_bottom_to_top": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "kw": 56,
+      "name": "旅",
+      "unicode": "䷷",
+      "lower": "艮",
+      "upper": "离",
+      "yang_count": 3,
+      "xiantian_index_0": 50,
+      "palace": "离",
+      "stage": "一世",
+      "shi": 1,
+      "ying": 4,
+      "palace_element": "火",
+      "square": {
+        "row_0_top": 1,
+        "col_0_left": 5
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 345.9375,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 14,
+      "bits": "001110",
+      "lines_bottom_to_top": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "kw": 31,
+      "name": "咸",
+      "unicode": "䷞",
+      "lower": "艮",
+      "upper": "兑",
+      "yang_count": 3,
+      "xiantian_index_0": 49,
+      "palace": "兑",
+      "stage": "三世",
+      "shi": 3,
+      "ying": 6,
+      "palace_element": "金",
+      "square": {
+        "row_0_top": 1,
+        "col_0_left": 6
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 351.5625,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 15,
+      "bits": "001111",
+      "lines_bottom_to_top": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "kw": 33,
+      "name": "遯",
+      "unicode": "䷠",
+      "lower": "艮",
+      "upper": "乾",
+      "yang_count": 4,
+      "xiantian_index_0": 48,
+      "palace": "乾",
+      "stage": "二世",
+      "shi": 2,
+      "ying": 5,
+      "palace_element": "金",
+      "square": {
+        "row_0_top": 1,
+        "col_0_left": 7
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 357.1875,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 16,
+      "bits": "010000",
+      "lines_bottom_to_top": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kw": 7,
+      "name": "师",
+      "unicode": "䷆",
+      "lower": "坎",
+      "upper": "坤",
+      "yang_count": 1,
+      "xiantian_index_0": 47,
+      "palace": "坎",
+      "stage": "归魂",
+      "shi": 3,
+      "ying": 6,
+      "palace_element": "水",
+      "square": {
+        "row_0_top": 2,
+        "col_0_left": 0
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 2.8125,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 17,
+      "bits": "010001",
+      "lines_bottom_to_top": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "kw": 4,
+      "name": "蒙",
+      "unicode": "䷃",
+      "lower": "坎",
+      "upper": "艮",
+      "yang_count": 2,
+      "xiantian_index_0": 46,
+      "palace": "离",
+      "stage": "四世",
+      "shi": 4,
+      "ying": 1,
+      "palace_element": "火",
+      "square": {
+        "row_0_top": 2,
+        "col_0_left": 1
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 8.4375,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 18,
+      "bits": "010010",
+      "lines_bottom_to_top": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "kw": 29,
+      "name": "坎",
+      "unicode": "䷜",
+      "lower": "坎",
+      "upper": "坎",
+      "yang_count": 2,
+      "xiantian_index_0": 45,
+      "palace": "坎",
+      "stage": "本宫",
+      "shi": 6,
+      "ying": 3,
+      "palace_element": "水",
+      "square": {
+        "row_0_top": 2,
+        "col_0_left": 2
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 14.0625,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 19,
+      "bits": "010011",
+      "lines_bottom_to_top": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "kw": 59,
+      "name": "涣",
+      "unicode": "䷺",
+      "lower": "坎",
+      "upper": "巽",
+      "yang_count": 3,
+      "xiantian_index_0": 44,
+      "palace": "离",
+      "stage": "五世",
+      "shi": 5,
+      "ying": 2,
+      "palace_element": "火",
+      "square": {
+        "row_0_top": 2,
+        "col_0_left": 3
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 19.6875,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 20,
+      "bits": "010100",
+      "lines_bottom_to_top": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "kw": 40,
+      "name": "解",
+      "unicode": "䷧",
+      "lower": "坎",
+      "upper": "震",
+      "yang_count": 2,
+      "xiantian_index_0": 43,
+      "palace": "震",
+      "stage": "二世",
+      "shi": 2,
+      "ying": 5,
+      "palace_element": "木",
+      "square": {
+        "row_0_top": 2,
+        "col_0_left": 4
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 25.3125,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 21,
+      "bits": "010101",
+      "lines_bottom_to_top": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "kw": 64,
+      "name": "未济",
+      "unicode": "䷿",
+      "lower": "坎",
+      "upper": "离",
+      "yang_count": 3,
+      "xiantian_index_0": 42,
+      "palace": "离",
+      "stage": "三世",
+      "shi": 3,
+      "ying": 6,
+      "palace_element": "火",
+      "square": {
+        "row_0_top": 2,
+        "col_0_left": 5
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 30.9375,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 22,
+      "bits": "010110",
+      "lines_bottom_to_top": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "kw": 47,
+      "name": "困",
+      "unicode": "䷮",
+      "lower": "坎",
+      "upper": "兑",
+      "yang_count": 3,
+      "xiantian_index_0": 41,
+      "palace": "兑",
+      "stage": "一世",
+      "shi": 1,
+      "ying": 4,
+      "palace_element": "金",
+      "square": {
+        "row_0_top": 2,
+        "col_0_left": 6
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 36.5625,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 23,
+      "bits": "010111",
+      "lines_bottom_to_top": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "kw": 6,
+      "name": "讼",
+      "unicode": "䷅",
+      "lower": "坎",
+      "upper": "乾",
+      "yang_count": 4,
+      "xiantian_index_0": 40,
+      "palace": "离",
+      "stage": "游魂",
+      "shi": 4,
+      "ying": 1,
+      "palace_element": "火",
+      "square": {
+        "row_0_top": 2,
+        "col_0_left": 7
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 42.1875,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 24,
+      "bits": "011000",
+      "lines_bottom_to_top": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "kw": 46,
+      "name": "升",
+      "unicode": "䷭",
+      "lower": "巽",
+      "upper": "坤",
+      "yang_count": 2,
+      "xiantian_index_0": 39,
+      "palace": "震",
+      "stage": "四世",
+      "shi": 4,
+      "ying": 1,
+      "palace_element": "木",
+      "square": {
+        "row_0_top": 3,
+        "col_0_left": 0
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 47.8125,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 25,
+      "bits": "011001",
+      "lines_bottom_to_top": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "kw": 18,
+      "name": "蛊",
+      "unicode": "䷑",
+      "lower": "巽",
+      "upper": "艮",
+      "yang_count": 3,
+      "xiantian_index_0": 38,
+      "palace": "巽",
+      "stage": "归魂",
+      "shi": 3,
+      "ying": 6,
+      "palace_element": "木",
+      "square": {
+        "row_0_top": 3,
+        "col_0_left": 1
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 53.4375,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 26,
+      "bits": "011010",
+      "lines_bottom_to_top": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "kw": 48,
+      "name": "井",
+      "unicode": "䷯",
+      "lower": "巽",
+      "upper": "坎",
+      "yang_count": 3,
+      "xiantian_index_0": 37,
+      "palace": "震",
+      "stage": "五世",
+      "shi": 5,
+      "ying": 2,
+      "palace_element": "木",
+      "square": {
+        "row_0_top": 3,
+        "col_0_left": 2
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 59.0625,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 27,
+      "bits": "011011",
+      "lines_bottom_to_top": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "kw": 57,
+      "name": "巽",
+      "unicode": "䷸",
+      "lower": "巽",
+      "upper": "巽",
+      "yang_count": 4,
+      "xiantian_index_0": 36,
+      "palace": "巽",
+      "stage": "本宫",
+      "shi": 6,
+      "ying": 3,
+      "palace_element": "木",
+      "square": {
+        "row_0_top": 3,
+        "col_0_left": 3
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 64.6875,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 28,
+      "bits": "011100",
+      "lines_bottom_to_top": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "kw": 32,
+      "name": "恒",
+      "unicode": "䷟",
+      "lower": "巽",
+      "upper": "震",
+      "yang_count": 3,
+      "xiantian_index_0": 35,
+      "palace": "震",
+      "stage": "三世",
+      "shi": 3,
+      "ying": 6,
+      "palace_element": "木",
+      "square": {
+        "row_0_top": 3,
+        "col_0_left": 4
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 70.3125,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 29,
+      "bits": "011101",
+      "lines_bottom_to_top": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "kw": 50,
+      "name": "鼎",
+      "unicode": "䷱",
+      "lower": "巽",
+      "upper": "离",
+      "yang_count": 4,
+      "xiantian_index_0": 34,
+      "palace": "离",
+      "stage": "二世",
+      "shi": 2,
+      "ying": 5,
+      "palace_element": "火",
+      "square": {
+        "row_0_top": 3,
+        "col_0_left": 5
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 75.9375,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 30,
+      "bits": "011110",
+      "lines_bottom_to_top": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "kw": 28,
+      "name": "大过",
+      "unicode": "䷛",
+      "lower": "巽",
+      "upper": "兑",
+      "yang_count": 4,
+      "xiantian_index_0": 33,
+      "palace": "震",
+      "stage": "游魂",
+      "shi": 4,
+      "ying": 1,
+      "palace_element": "木",
+      "square": {
+        "row_0_top": 3,
+        "col_0_left": 6
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 81.5625,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 31,
+      "bits": "011111",
+      "lines_bottom_to_top": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "kw": 44,
+      "name": "姤",
+      "unicode": "䷫",
+      "lower": "巽",
+      "upper": "乾",
+      "yang_count": 5,
+      "xiantian_index_0": 32,
+      "palace": "乾",
+      "stage": "一世",
+      "shi": 1,
+      "ying": 4,
+      "palace_element": "金",
+      "square": {
+        "row_0_top": 3,
+        "col_0_left": 7
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 87.1875,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 32,
+      "bits": "100000",
+      "lines_bottom_to_top": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kw": 24,
+      "name": "复",
+      "unicode": "䷗",
+      "lower": "震",
+      "upper": "坤",
+      "yang_count": 1,
+      "xiantian_index_0": 31,
+      "palace": "坤",
+      "stage": "一世",
+      "shi": 1,
+      "ying": 4,
+      "palace_element": "土",
+      "square": {
+        "row_0_top": 4,
+        "col_0_left": 0
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 267.1875,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 33,
+      "bits": "100001",
+      "lines_bottom_to_top": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "kw": 27,
+      "name": "颐",
+      "unicode": "䷚",
+      "lower": "震",
+      "upper": "艮",
+      "yang_count": 2,
+      "xiantian_index_0": 30,
+      "palace": "巽",
+      "stage": "游魂",
+      "shi": 4,
+      "ying": 1,
+      "palace_element": "木",
+      "square": {
+        "row_0_top": 4,
+        "col_0_left": 1
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 261.5625,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 34,
+      "bits": "100010",
+      "lines_bottom_to_top": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "kw": 3,
+      "name": "屯",
+      "unicode": "䷂",
+      "lower": "震",
+      "upper": "坎",
+      "yang_count": 2,
+      "xiantian_index_0": 29,
+      "palace": "坎",
+      "stage": "二世",
+      "shi": 2,
+      "ying": 5,
+      "palace_element": "水",
+      "square": {
+        "row_0_top": 4,
+        "col_0_left": 2
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 255.9375,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 35,
+      "bits": "100011",
+      "lines_bottom_to_top": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "kw": 42,
+      "name": "益",
+      "unicode": "䷩",
+      "lower": "震",
+      "upper": "巽",
+      "yang_count": 3,
+      "xiantian_index_0": 28,
+      "palace": "巽",
+      "stage": "三世",
+      "shi": 3,
+      "ying": 6,
+      "palace_element": "木",
+      "square": {
+        "row_0_top": 4,
+        "col_0_left": 3
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 250.3125,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 36,
+      "bits": "100100",
+      "lines_bottom_to_top": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "kw": 51,
+      "name": "震",
+      "unicode": "䷲",
+      "lower": "震",
+      "upper": "震",
+      "yang_count": 2,
+      "xiantian_index_0": 27,
+      "palace": "震",
+      "stage": "本宫",
+      "shi": 6,
+      "ying": 3,
+      "palace_element": "木",
+      "square": {
+        "row_0_top": 4,
+        "col_0_left": 4
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 244.6875,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 37,
+      "bits": "100101",
+      "lines_bottom_to_top": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "kw": 21,
+      "name": "噬嗑",
+      "unicode": "䷔",
+      "lower": "震",
+      "upper": "离",
+      "yang_count": 3,
+      "xiantian_index_0": 26,
+      "palace": "巽",
+      "stage": "五世",
+      "shi": 5,
+      "ying": 2,
+      "palace_element": "木",
+      "square": {
+        "row_0_top": 4,
+        "col_0_left": 5
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 239.0625,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 38,
+      "bits": "100110",
+      "lines_bottom_to_top": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "kw": 17,
+      "name": "随",
+      "unicode": "䷐",
+      "lower": "震",
+      "upper": "兑",
+      "yang_count": 3,
+      "xiantian_index_0": 25,
+      "palace": "震",
+      "stage": "归魂",
+      "shi": 3,
+      "ying": 6,
+      "palace_element": "木",
+      "square": {
+        "row_0_top": 4,
+        "col_0_left": 6
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 233.4375,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 39,
+      "bits": "100111",
+      "lines_bottom_to_top": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "kw": 25,
+      "name": "无妄",
+      "unicode": "䷘",
+      "lower": "震",
+      "upper": "乾",
+      "yang_count": 4,
+      "xiantian_index_0": 24,
+      "palace": "巽",
+      "stage": "四世",
+      "shi": 4,
+      "ying": 1,
+      "palace_element": "木",
+      "square": {
+        "row_0_top": 4,
+        "col_0_left": 7
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 227.8125,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 40,
+      "bits": "101000",
+      "lines_bottom_to_top": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "kw": 36,
+      "name": "明夷",
+      "unicode": "䷣",
+      "lower": "离",
+      "upper": "坤",
+      "yang_count": 2,
+      "xiantian_index_0": 23,
+      "palace": "坎",
+      "stage": "游魂",
+      "shi": 4,
+      "ying": 1,
+      "palace_element": "水",
+      "square": {
+        "row_0_top": 5,
+        "col_0_left": 0
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 222.1875,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 41,
+      "bits": "101001",
+      "lines_bottom_to_top": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "kw": 22,
+      "name": "贲",
+      "unicode": "䷕",
+      "lower": "离",
+      "upper": "艮",
+      "yang_count": 3,
+      "xiantian_index_0": 22,
+      "palace": "艮",
+      "stage": "一世",
+      "shi": 1,
+      "ying": 4,
+      "palace_element": "土",
+      "square": {
+        "row_0_top": 5,
+        "col_0_left": 1
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 216.5625,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 42,
+      "bits": "101010",
+      "lines_bottom_to_top": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "kw": 63,
+      "name": "既济",
+      "unicode": "䷾",
+      "lower": "离",
+      "upper": "坎",
+      "yang_count": 3,
+      "xiantian_index_0": 21,
+      "palace": "坎",
+      "stage": "三世",
+      "shi": 3,
+      "ying": 6,
+      "palace_element": "水",
+      "square": {
+        "row_0_top": 5,
+        "col_0_left": 2
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 210.9375,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 43,
+      "bits": "101011",
+      "lines_bottom_to_top": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "kw": 37,
+      "name": "家人",
+      "unicode": "䷤",
+      "lower": "离",
+      "upper": "巽",
+      "yang_count": 4,
+      "xiantian_index_0": 20,
+      "palace": "巽",
+      "stage": "二世",
+      "shi": 2,
+      "ying": 5,
+      "palace_element": "木",
+      "square": {
+        "row_0_top": 5,
+        "col_0_left": 3
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 205.3125,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 44,
+      "bits": "101100",
+      "lines_bottom_to_top": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "kw": 55,
+      "name": "丰",
+      "unicode": "䷶",
+      "lower": "离",
+      "upper": "震",
+      "yang_count": 3,
+      "xiantian_index_0": 19,
+      "palace": "坎",
+      "stage": "五世",
+      "shi": 5,
+      "ying": 2,
+      "palace_element": "水",
+      "square": {
+        "row_0_top": 5,
+        "col_0_left": 4
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 199.6875,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 45,
+      "bits": "101101",
+      "lines_bottom_to_top": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "kw": 30,
+      "name": "离",
+      "unicode": "䷝",
+      "lower": "离",
+      "upper": "离",
+      "yang_count": 4,
+      "xiantian_index_0": 18,
+      "palace": "离",
+      "stage": "本宫",
+      "shi": 6,
+      "ying": 3,
+      "palace_element": "火",
+      "square": {
+        "row_0_top": 5,
+        "col_0_left": 5
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 194.0625,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 46,
+      "bits": "101110",
+      "lines_bottom_to_top": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "kw": 49,
+      "name": "革",
+      "unicode": "䷰",
+      "lower": "离",
+      "upper": "兑",
+      "yang_count": 4,
+      "xiantian_index_0": 17,
+      "palace": "坎",
+      "stage": "四世",
+      "shi": 4,
+      "ying": 1,
+      "palace_element": "水",
+      "square": {
+        "row_0_top": 5,
+        "col_0_left": 6
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 188.4375,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 47,
+      "bits": "101111",
+      "lines_bottom_to_top": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "kw": 13,
+      "name": "同人",
+      "unicode": "䷌",
+      "lower": "离",
+      "upper": "乾",
+      "yang_count": 5,
+      "xiantian_index_0": 16,
+      "palace": "离",
+      "stage": "归魂",
+      "shi": 3,
+      "ying": 6,
+      "palace_element": "火",
+      "square": {
+        "row_0_top": 5,
+        "col_0_left": 7
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 182.8125,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 48,
+      "bits": "110000",
+      "lines_bottom_to_top": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kw": 19,
+      "name": "临",
+      "unicode": "䷒",
+      "lower": "兑",
+      "upper": "坤",
+      "yang_count": 2,
+      "xiantian_index_0": 15,
+      "palace": "坤",
+      "stage": "二世",
+      "shi": 2,
+      "ying": 5,
+      "palace_element": "土",
+      "square": {
+        "row_0_top": 6,
+        "col_0_left": 0
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 177.1875,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 49,
+      "bits": "110001",
+      "lines_bottom_to_top": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "kw": 41,
+      "name": "损",
+      "unicode": "䷨",
+      "lower": "兑",
+      "upper": "艮",
+      "yang_count": 3,
+      "xiantian_index_0": 14,
+      "palace": "艮",
+      "stage": "三世",
+      "shi": 3,
+      "ying": 6,
+      "palace_element": "土",
+      "square": {
+        "row_0_top": 6,
+        "col_0_left": 1
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 171.5625,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 50,
+      "bits": "110010",
+      "lines_bottom_to_top": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "kw": 60,
+      "name": "节",
+      "unicode": "䷻",
+      "lower": "兑",
+      "upper": "坎",
+      "yang_count": 3,
+      "xiantian_index_0": 13,
+      "palace": "坎",
+      "stage": "一世",
+      "shi": 1,
+      "ying": 4,
+      "palace_element": "水",
+      "square": {
+        "row_0_top": 6,
+        "col_0_left": 2
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 165.9375,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 51,
+      "bits": "110011",
+      "lines_bottom_to_top": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "kw": 61,
+      "name": "中孚",
+      "unicode": "䷼",
+      "lower": "兑",
+      "upper": "巽",
+      "yang_count": 4,
+      "xiantian_index_0": 12,
+      "palace": "艮",
+      "stage": "游魂",
+      "shi": 4,
+      "ying": 1,
+      "palace_element": "土",
+      "square": {
+        "row_0_top": 6,
+        "col_0_left": 3
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 160.3125,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 52,
+      "bits": "110100",
+      "lines_bottom_to_top": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "kw": 54,
+      "name": "归妹",
+      "unicode": "䷵",
+      "lower": "兑",
+      "upper": "震",
+      "yang_count": 3,
+      "xiantian_index_0": 11,
+      "palace": "兑",
+      "stage": "归魂",
+      "shi": 3,
+      "ying": 6,
+      "palace_element": "金",
+      "square": {
+        "row_0_top": 6,
+        "col_0_left": 4
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 154.6875,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 53,
+      "bits": "110101",
+      "lines_bottom_to_top": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "kw": 38,
+      "name": "睽",
+      "unicode": "䷥",
+      "lower": "兑",
+      "upper": "离",
+      "yang_count": 4,
+      "xiantian_index_0": 10,
+      "palace": "艮",
+      "stage": "四世",
+      "shi": 4,
+      "ying": 1,
+      "palace_element": "土",
+      "square": {
+        "row_0_top": 6,
+        "col_0_left": 5
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 149.0625,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 54,
+      "bits": "110110",
+      "lines_bottom_to_top": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "kw": 58,
+      "name": "兑",
+      "unicode": "䷹",
+      "lower": "兑",
+      "upper": "兑",
+      "yang_count": 4,
+      "xiantian_index_0": 9,
+      "palace": "兑",
+      "stage": "本宫",
+      "shi": 6,
+      "ying": 3,
+      "palace_element": "金",
+      "square": {
+        "row_0_top": 6,
+        "col_0_left": 6
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 143.4375,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 55,
+      "bits": "110111",
+      "lines_bottom_to_top": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "kw": 10,
+      "name": "履",
+      "unicode": "䷉",
+      "lower": "兑",
+      "upper": "乾",
+      "yang_count": 5,
+      "xiantian_index_0": 8,
+      "palace": "艮",
+      "stage": "五世",
+      "shi": 5,
+      "ying": 2,
+      "palace_element": "土",
+      "square": {
+        "row_0_top": 6,
+        "col_0_left": 7
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 137.8125,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 56,
+      "bits": "111000",
+      "lines_bottom_to_top": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "kw": 11,
+      "name": "泰",
+      "unicode": "䷊",
+      "lower": "乾",
+      "upper": "坤",
+      "yang_count": 3,
+      "xiantian_index_0": 7,
+      "palace": "坤",
+      "stage": "三世",
+      "shi": 3,
+      "ying": 6,
+      "palace_element": "土",
+      "square": {
+        "row_0_top": 7,
+        "col_0_left": 0
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 132.1875,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 57,
+      "bits": "111001",
+      "lines_bottom_to_top": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "kw": 26,
+      "name": "大畜",
+      "unicode": "䷙",
+      "lower": "乾",
+      "upper": "艮",
+      "yang_count": 4,
+      "xiantian_index_0": 6,
+      "palace": "艮",
+      "stage": "二世",
+      "shi": 2,
+      "ying": 5,
+      "palace_element": "土",
+      "square": {
+        "row_0_top": 7,
+        "col_0_left": 1
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 126.5625,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 58,
+      "bits": "111010",
+      "lines_bottom_to_top": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "kw": 5,
+      "name": "需",
+      "unicode": "䷄",
+      "lower": "乾",
+      "upper": "坎",
+      "yang_count": 4,
+      "xiantian_index_0": 5,
+      "palace": "坤",
+      "stage": "游魂",
+      "shi": 4,
+      "ying": 1,
+      "palace_element": "土",
+      "square": {
+        "row_0_top": 7,
+        "col_0_left": 2
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 120.9375,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 59,
+      "bits": "111011",
+      "lines_bottom_to_top": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "kw": 9,
+      "name": "小畜",
+      "unicode": "䷈",
+      "lower": "乾",
+      "upper": "巽",
+      "yang_count": 5,
+      "xiantian_index_0": 4,
+      "palace": "巽",
+      "stage": "一世",
+      "shi": 1,
+      "ying": 4,
+      "palace_element": "木",
+      "square": {
+        "row_0_top": 7,
+        "col_0_left": 3
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 115.3125,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 60,
+      "bits": "111100",
+      "lines_bottom_to_top": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "kw": 34,
+      "name": "大壮",
+      "unicode": "䷡",
+      "lower": "乾",
+      "upper": "震",
+      "yang_count": 4,
+      "xiantian_index_0": 3,
+      "palace": "坤",
+      "stage": "四世",
+      "shi": 4,
+      "ying": 1,
+      "palace_element": "土",
+      "square": {
+        "row_0_top": 7,
+        "col_0_left": 4
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 109.6875,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 61,
+      "bits": "111101",
+      "lines_bottom_to_top": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "kw": 14,
+      "name": "大有",
+      "unicode": "䷍",
+      "lower": "乾",
+      "upper": "离",
+      "yang_count": 5,
+      "xiantian_index_0": 2,
+      "palace": "乾",
+      "stage": "归魂",
+      "shi": 3,
+      "ying": 6,
+      "palace_element": "金",
+      "square": {
+        "row_0_top": 7,
+        "col_0_left": 5
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 104.0625,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 62,
+      "bits": "111110",
+      "lines_bottom_to_top": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "kw": 43,
+      "name": "夬",
+      "unicode": "䷪",
+      "lower": "乾",
+      "upper": "兑",
+      "yang_count": 5,
+      "xiantian_index_0": 1,
+      "palace": "坤",
+      "stage": "五世",
+      "shi": 5,
+      "ying": 2,
+      "palace_element": "土",
+      "square": {
+        "row_0_top": 7,
+        "col_0_left": 6
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 98.4375,
+        "south_at_top": true
+      }
+    },
+    {
+      "value": 63,
+      "bits": "111111",
+      "lines_bottom_to_top": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "kw": 1,
+      "name": "乾",
+      "unicode": "䷀",
+      "lower": "乾",
+      "upper": "乾",
+      "yang_count": 6,
+      "xiantian_index_0": 0,
+      "palace": "乾",
+      "stage": "本宫",
+      "shi": 6,
+      "ying": 3,
+      "palace_element": "金",
+      "square": {
+        "row_0_top": 7,
+        "col_0_left": 7
+      },
+      "circle": {
+        "angle_deg_ccw_from_right": 92.8125,
+        "south_at_top": true
+      }
+    }
+  ]
+}

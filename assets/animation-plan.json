@@ -1,0 +1,2010 @@
+{
+  "schema_version": "1",
+  "skill_version": "0.1.0-candidate",
+  "time_unit": "ms",
+  "timing_note": "relative to chapter start; chosen illustrative intervals, not upstream film timing",
+  "chapters": [
+    {
+      "chapter": "生成",
+      "duration_ms": 4900,
+      "events": [
+        {
+          "depth": 0,
+          "states": [
+            ""
+          ],
+          "at_ms": 0
+        },
+        {
+          "depth": 1,
+          "states": [
+            "1",
+            "0"
+          ],
+          "at_ms": 700
+        },
+        {
+          "depth": 2,
+          "states": [
+            "11",
+            "10",
+            "01",
+            "00"
+          ],
+          "at_ms": 1400
+        },
+        {
+          "depth": 3,
+          "states": [
+            "111",
+            "110",
+            "101",
+            "100",
+            "011",
+            "010",
+            "001",
+            "000"
+          ],
+          "at_ms": 2100
+        },
+        {
+          "depth": 4,
+          "states": [
+            "1111",
+            "1110",
+            "1101",
+            "1100",
+            "1011",
+            "1010",
+            "1001",
+            "1000",
+            "0111",
+            "0110",
+            "0101",
+            "0100",
+            "0011",
+            "0010",
+            "0001",
+            "0000"
+          ],
+          "at_ms": 2800
+        },
+        {
+          "depth": 5,
+          "states": [
+            "11111",
+            "11110",
+            "11101",
+            "11100",
+            "11011",
+            "11010",
+            "11001",
+            "11000",
+            "10111",
+            "10110",
+            "10101",
+            "10100",
+            "10011",
+            "10010",
+            "10001",
+            "10000",
+            "01111",
+            "01110",
+            "01101",
+            "01100",
+            "01011",
+            "01010",
+            "01001",
+            "01000",
+            "00111",
+            "00110",
+            "00101",
+            "00100",
+            "00011",
+            "00010",
+            "00001",
+            "00000"
+          ],
+          "at_ms": 3500
+        },
+        {
+          "depth": 6,
+          "states": [
+            "111111",
+            "111110",
+            "111101",
+            "111100",
+            "111011",
+            "111010",
+            "111001",
+            "111000",
+            "110111",
+            "110110",
+            "110101",
+            "110100",
+            "110011",
+            "110010",
+            "110001",
+            "110000",
+            "101111",
+            "101110",
+            "101101",
+            "101100",
+            "101011",
+            "101010",
+            "101001",
+            "101000",
+            "100111",
+            "100110",
+            "100101",
+            "100100",
+            "100011",
+            "100010",
+            "100001",
+            "100000",
+            "011111",
+            "011110",
+            "011101",
+            "011100",
+            "011011",
+            "011010",
+            "011001",
+            "011000",
+            "010111",
+            "010110",
+            "010101",
+            "010100",
+            "010011",
+            "010010",
+            "010001",
+            "010000",
+            "001111",
+            "001110",
+            "001101",
+            "001100",
+            "001011",
+            "001010",
+            "001001",
+            "001000",
+            "000111",
+            "000110",
+            "000101",
+            "000100",
+            "000011",
+            "000010",
+            "000001",
+            "000000"
+          ],
+          "at_ms": 4200
+        }
+      ]
+    },
+    {
+      "chapter": "方圆",
+      "duration_ms": 6400,
+      "events": [
+        {
+          "value": 63,
+          "square": {
+            "row_0_top": 7,
+            "col_0_left": 7
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 92.8125,
+            "south_at_top": true
+          },
+          "at_ms": 0
+        },
+        {
+          "value": 62,
+          "square": {
+            "row_0_top": 7,
+            "col_0_left": 6
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 98.4375,
+            "south_at_top": true
+          },
+          "at_ms": 100
+        },
+        {
+          "value": 61,
+          "square": {
+            "row_0_top": 7,
+            "col_0_left": 5
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 104.0625,
+            "south_at_top": true
+          },
+          "at_ms": 200
+        },
+        {
+          "value": 60,
+          "square": {
+            "row_0_top": 7,
+            "col_0_left": 4
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 109.6875,
+            "south_at_top": true
+          },
+          "at_ms": 300
+        },
+        {
+          "value": 59,
+          "square": {
+            "row_0_top": 7,
+            "col_0_left": 3
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 115.3125,
+            "south_at_top": true
+          },
+          "at_ms": 400
+        },
+        {
+          "value": 58,
+          "square": {
+            "row_0_top": 7,
+            "col_0_left": 2
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 120.9375,
+            "south_at_top": true
+          },
+          "at_ms": 500
+        },
+        {
+          "value": 57,
+          "square": {
+            "row_0_top": 7,
+            "col_0_left": 1
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 126.5625,
+            "south_at_top": true
+          },
+          "at_ms": 600
+        },
+        {
+          "value": 56,
+          "square": {
+            "row_0_top": 7,
+            "col_0_left": 0
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 132.1875,
+            "south_at_top": true
+          },
+          "at_ms": 700
+        },
+        {
+          "value": 55,
+          "square": {
+            "row_0_top": 6,
+            "col_0_left": 7
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 137.8125,
+            "south_at_top": true
+          },
+          "at_ms": 800
+        },
+        {
+          "value": 54,
+          "square": {
+            "row_0_top": 6,
+            "col_0_left": 6
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 143.4375,
+            "south_at_top": true
+          },
+          "at_ms": 900
+        },
+        {
+          "value": 53,
+          "square": {
+            "row_0_top": 6,
+            "col_0_left": 5
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 149.0625,
+            "south_at_top": true
+          },
+          "at_ms": 1000
+        },
+        {
+          "value": 52,
+          "square": {
+            "row_0_top": 6,
+            "col_0_left": 4
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 154.6875,
+            "south_at_top": true
+          },
+          "at_ms": 1100
+        },
+        {
+          "value": 51,
+          "square": {
+            "row_0_top": 6,
+            "col_0_left": 3
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 160.3125,
+            "south_at_top": true
+          },
+          "at_ms": 1200
+        },
+        {
+          "value": 50,
+          "square": {
+            "row_0_top": 6,
+            "col_0_left": 2
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 165.9375,
+            "south_at_top": true
+          },
+          "at_ms": 1300
+        },
+        {
+          "value": 49,
+          "square": {
+            "row_0_top": 6,
+            "col_0_left": 1
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 171.5625,
+            "south_at_top": true
+          },
+          "at_ms": 1400
+        },
+        {
+          "value": 48,
+          "square": {
+            "row_0_top": 6,
+            "col_0_left": 0
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 177.1875,
+            "south_at_top": true
+          },
+          "at_ms": 1500
+        },
+        {
+          "value": 47,
+          "square": {
+            "row_0_top": 5,
+            "col_0_left": 7
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 182.8125,
+            "south_at_top": true
+          },
+          "at_ms": 1600
+        },
+        {
+          "value": 46,
+          "square": {
+            "row_0_top": 5,
+            "col_0_left": 6
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 188.4375,
+            "south_at_top": true
+          },
+          "at_ms": 1700
+        },
+        {
+          "value": 45,
+          "square": {
+            "row_0_top": 5,
+            "col_0_left": 5
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 194.0625,
+            "south_at_top": true
+          },
+          "at_ms": 1800
+        },
+        {
+          "value": 44,
+          "square": {
+            "row_0_top": 5,
+            "col_0_left": 4
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 199.6875,
+            "south_at_top": true
+          },
+          "at_ms": 1900
+        },
+        {
+          "value": 43,
+          "square": {
+            "row_0_top": 5,
+            "col_0_left": 3
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 205.3125,
+            "south_at_top": true
+          },
+          "at_ms": 2000
+        },
+        {
+          "value": 42,
+          "square": {
+            "row_0_top": 5,
+            "col_0_left": 2
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 210.9375,
+            "south_at_top": true
+          },
+          "at_ms": 2100
+        },
+        {
+          "value": 41,
+          "square": {
+            "row_0_top": 5,
+            "col_0_left": 1
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 216.5625,
+            "south_at_top": true
+          },
+          "at_ms": 2200
+        },
+        {
+          "value": 40,
+          "square": {
+            "row_0_top": 5,
+            "col_0_left": 0
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 222.1875,
+            "south_at_top": true
+          },
+          "at_ms": 2300
+        },
+        {
+          "value": 39,
+          "square": {
+            "row_0_top": 4,
+            "col_0_left": 7
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 227.8125,
+            "south_at_top": true
+          },
+          "at_ms": 2400
+        },
+        {
+          "value": 38,
+          "square": {
+            "row_0_top": 4,
+            "col_0_left": 6
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 233.4375,
+            "south_at_top": true
+          },
+          "at_ms": 2500
+        },
+        {
+          "value": 37,
+          "square": {
+            "row_0_top": 4,
+            "col_0_left": 5
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 239.0625,
+            "south_at_top": true
+          },
+          "at_ms": 2600
+        },
+        {
+          "value": 36,
+          "square": {
+            "row_0_top": 4,
+            "col_0_left": 4
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 244.6875,
+            "south_at_top": true
+          },
+          "at_ms": 2700
+        },
+        {
+          "value": 35,
+          "square": {
+            "row_0_top": 4,
+            "col_0_left": 3
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 250.3125,
+            "south_at_top": true
+          },
+          "at_ms": 2800
+        },
+        {
+          "value": 34,
+          "square": {
+            "row_0_top": 4,
+            "col_0_left": 2
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 255.9375,
+            "south_at_top": true
+          },
+          "at_ms": 2900
+        },
+        {
+          "value": 33,
+          "square": {
+            "row_0_top": 4,
+            "col_0_left": 1
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 261.5625,
+            "south_at_top": true
+          },
+          "at_ms": 3000
+        },
+        {
+          "value": 32,
+          "square": {
+            "row_0_top": 4,
+            "col_0_left": 0
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 267.1875,
+            "south_at_top": true
+          },
+          "at_ms": 3100
+        },
+        {
+          "value": 31,
+          "square": {
+            "row_0_top": 3,
+            "col_0_left": 7
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 87.1875,
+            "south_at_top": true
+          },
+          "at_ms": 3200
+        },
+        {
+          "value": 30,
+          "square": {
+            "row_0_top": 3,
+            "col_0_left": 6
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 81.5625,
+            "south_at_top": true
+          },
+          "at_ms": 3300
+        },
+        {
+          "value": 29,
+          "square": {
+            "row_0_top": 3,
+            "col_0_left": 5
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 75.9375,
+            "south_at_top": true
+          },
+          "at_ms": 3400
+        },
+        {
+          "value": 28,
+          "square": {
+            "row_0_top": 3,
+            "col_0_left": 4
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 70.3125,
+            "south_at_top": true
+          },
+          "at_ms": 3500
+        },
+        {
+          "value": 27,
+          "square": {
+            "row_0_top": 3,
+            "col_0_left": 3
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 64.6875,
+            "south_at_top": true
+          },
+          "at_ms": 3600
+        },
+        {
+          "value": 26,
+          "square": {
+            "row_0_top": 3,
+            "col_0_left": 2
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 59.0625,
+            "south_at_top": true
+          },
+          "at_ms": 3700
+        },
+        {
+          "value": 25,
+          "square": {
+            "row_0_top": 3,
+            "col_0_left": 1
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 53.4375,
+            "south_at_top": true
+          },
+          "at_ms": 3800
+        },
+        {
+          "value": 24,
+          "square": {
+            "row_0_top": 3,
+            "col_0_left": 0
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 47.8125,
+            "south_at_top": true
+          },
+          "at_ms": 3900
+        },
+        {
+          "value": 23,
+          "square": {
+            "row_0_top": 2,
+            "col_0_left": 7
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 42.1875,
+            "south_at_top": true
+          },
+          "at_ms": 4000
+        },
+        {
+          "value": 22,
+          "square": {
+            "row_0_top": 2,
+            "col_0_left": 6
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 36.5625,
+            "south_at_top": true
+          },
+          "at_ms": 4100
+        },
+        {
+          "value": 21,
+          "square": {
+            "row_0_top": 2,
+            "col_0_left": 5
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 30.9375,
+            "south_at_top": true
+          },
+          "at_ms": 4200
+        },
+        {
+          "value": 20,
+          "square": {
+            "row_0_top": 2,
+            "col_0_left": 4
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 25.3125,
+            "south_at_top": true
+          },
+          "at_ms": 4300
+        },
+        {
+          "value": 19,
+          "square": {
+            "row_0_top": 2,
+            "col_0_left": 3
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 19.6875,
+            "south_at_top": true
+          },
+          "at_ms": 4400
+        },
+        {
+          "value": 18,
+          "square": {
+            "row_0_top": 2,
+            "col_0_left": 2
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 14.0625,
+            "south_at_top": true
+          },
+          "at_ms": 4500
+        },
+        {
+          "value": 17,
+          "square": {
+            "row_0_top": 2,
+            "col_0_left": 1
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 8.4375,
+            "south_at_top": true
+          },
+          "at_ms": 4600
+        },
+        {
+          "value": 16,
+          "square": {
+            "row_0_top": 2,
+            "col_0_left": 0
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 2.8125,
+            "south_at_top": true
+          },
+          "at_ms": 4700
+        },
+        {
+          "value": 15,
+          "square": {
+            "row_0_top": 1,
+            "col_0_left": 7
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 357.1875,
+            "south_at_top": true
+          },
+          "at_ms": 4800
+        },
+        {
+          "value": 14,
+          "square": {
+            "row_0_top": 1,
+            "col_0_left": 6
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 351.5625,
+            "south_at_top": true
+          },
+          "at_ms": 4900
+        },
+        {
+          "value": 13,
+          "square": {
+            "row_0_top": 1,
+            "col_0_left": 5
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 345.9375,
+            "south_at_top": true
+          },
+          "at_ms": 5000
+        },
+        {
+          "value": 12,
+          "square": {
+            "row_0_top": 1,
+            "col_0_left": 4
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 340.3125,
+            "south_at_top": true
+          },
+          "at_ms": 5100
+        },
+        {
+          "value": 11,
+          "square": {
+            "row_0_top": 1,
+            "col_0_left": 3
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 334.6875,
+            "south_at_top": true
+          },
+          "at_ms": 5200
+        },
+        {
+          "value": 10,
+          "square": {
+            "row_0_top": 1,
+            "col_0_left": 2
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 329.0625,
+            "south_at_top": true
+          },
+          "at_ms": 5300
+        },
+        {
+          "value": 9,
+          "square": {
+            "row_0_top": 1,
+            "col_0_left": 1
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 323.4375,
+            "south_at_top": true
+          },
+          "at_ms": 5400
+        },
+        {
+          "value": 8,
+          "square": {
+            "row_0_top": 1,
+            "col_0_left": 0
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 317.8125,
+            "south_at_top": true
+          },
+          "at_ms": 5500
+        },
+        {
+          "value": 7,
+          "square": {
+            "row_0_top": 0,
+            "col_0_left": 7
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 312.1875,
+            "south_at_top": true
+          },
+          "at_ms": 5600
+        },
+        {
+          "value": 6,
+          "square": {
+            "row_0_top": 0,
+            "col_0_left": 6
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 306.5625,
+            "south_at_top": true
+          },
+          "at_ms": 5700
+        },
+        {
+          "value": 5,
+          "square": {
+            "row_0_top": 0,
+            "col_0_left": 5
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 300.9375,
+            "south_at_top": true
+          },
+          "at_ms": 5800
+        },
+        {
+          "value": 4,
+          "square": {
+            "row_0_top": 0,
+            "col_0_left": 4
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 295.3125,
+            "south_at_top": true
+          },
+          "at_ms": 5900
+        },
+        {
+          "value": 3,
+          "square": {
+            "row_0_top": 0,
+            "col_0_left": 3
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 289.6875,
+            "south_at_top": true
+          },
+          "at_ms": 6000
+        },
+        {
+          "value": 2,
+          "square": {
+            "row_0_top": 0,
+            "col_0_left": 2
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 284.0625,
+            "south_at_top": true
+          },
+          "at_ms": 6100
+        },
+        {
+          "value": 1,
+          "square": {
+            "row_0_top": 0,
+            "col_0_left": 1
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 278.4375,
+            "south_at_top": true
+          },
+          "at_ms": 6200
+        },
+        {
+          "value": 0,
+          "square": {
+            "row_0_top": 0,
+            "col_0_left": 0
+          },
+          "circle": {
+            "angle_deg_ccw_from_right": 272.8125,
+            "south_at_top": true
+          },
+          "at_ms": 6300
+        }
+      ]
+    },
+    {
+      "chapter": "错综",
+      "duration_ms": 7360,
+      "events": [
+        {
+          "first": 63,
+          "second": 0,
+          "relation": "cuo",
+          "at_ms": 0
+        },
+        {
+          "first": 34,
+          "second": 17,
+          "relation": "zong",
+          "at_ms": 230
+        },
+        {
+          "first": 58,
+          "second": 23,
+          "relation": "zong",
+          "at_ms": 460
+        },
+        {
+          "first": 16,
+          "second": 2,
+          "relation": "zong",
+          "at_ms": 690
+        },
+        {
+          "first": 59,
+          "second": 55,
+          "relation": "zong",
+          "at_ms": 920
+        },
+        {
+          "first": 56,
+          "second": 7,
+          "relation": "zong",
+          "at_ms": 1150
+        },
+        {
+          "first": 47,
+          "second": 61,
+          "relation": "zong",
+          "at_ms": 1380
+        },
+        {
+          "first": 8,
+          "second": 4,
+          "relation": "zong",
+          "at_ms": 1610
+        },
+        {
+          "first": 38,
+          "second": 25,
+          "relation": "zong",
+          "at_ms": 1840
+        },
+        {
+          "first": 48,
+          "second": 3,
+          "relation": "zong",
+          "at_ms": 2070
+        },
+        {
+          "first": 37,
+          "second": 41,
+          "relation": "zong",
+          "at_ms": 2300
+        },
+        {
+          "first": 1,
+          "second": 32,
+          "relation": "zong",
+          "at_ms": 2530
+        },
+        {
+          "first": 39,
+          "second": 57,
+          "relation": "zong",
+          "at_ms": 2760
+        },
+        {
+          "first": 33,
+          "second": 30,
+          "relation": "cuo",
+          "at_ms": 2990
+        },
+        {
+          "first": 18,
+          "second": 45,
+          "relation": "cuo",
+          "at_ms": 3220
+        },
+        {
+          "first": 14,
+          "second": 28,
+          "relation": "zong",
+          "at_ms": 3450
+        },
+        {
+          "first": 15,
+          "second": 60,
+          "relation": "zong",
+          "at_ms": 3680
+        },
+        {
+          "first": 5,
+          "second": 40,
+          "relation": "zong",
+          "at_ms": 3910
+        },
+        {
+          "first": 43,
+          "second": 53,
+          "relation": "zong",
+          "at_ms": 4140
+        },
+        {
+          "first": 10,
+          "second": 20,
+          "relation": "zong",
+          "at_ms": 4370
+        },
+        {
+          "first": 49,
+          "second": 35,
+          "relation": "zong",
+          "at_ms": 4600
+        },
+        {
+          "first": 62,
+          "second": 31,
+          "relation": "zong",
+          "at_ms": 4830
+        },
+        {
+          "first": 6,
+          "second": 24,
+          "relation": "zong",
+          "at_ms": 5060
+        },
+        {
+          "first": 22,
+          "second": 26,
+          "relation": "zong",
+          "at_ms": 5290
+        },
+        {
+          "first": 46,
+          "second": 29,
+          "relation": "zong",
+          "at_ms": 5520
+        },
+        {
+          "first": 36,
+          "second": 9,
+          "relation": "zong",
+          "at_ms": 5750
+        },
+        {
+          "first": 11,
+          "second": 52,
+          "relation": "zong",
+          "at_ms": 5980
+        },
+        {
+          "first": 44,
+          "second": 13,
+          "relation": "zong",
+          "at_ms": 6210
+        },
+        {
+          "first": 27,
+          "second": 54,
+          "relation": "zong",
+          "at_ms": 6440
+        },
+        {
+          "first": 19,
+          "second": 50,
+          "relation": "zong",
+          "at_ms": 6670
+        },
+        {
+          "first": 51,
+          "second": 12,
+          "relation": "cuo",
+          "at_ms": 6900
+        },
+        {
+          "first": 42,
+          "second": 21,
+          "relation": "zong",
+          "at_ms": 7130
+        }
+      ]
+    },
+    {
+      "chapter": "互变",
+      "duration_ms": 6050,
+      "events": [
+        {
+          "kind": "nuclear",
+          "value": 34,
+          "at_ms": 0
+        },
+        {
+          "kind": "nuclear",
+          "value": 1,
+          "at_ms": 550
+        },
+        {
+          "kind": "nuclear",
+          "value": 0,
+          "at_ms": 1100
+        },
+        {
+          "kind": "nuclear",
+          "value": 0,
+          "at_ms": 1650
+        },
+        {
+          "kind": "single_line",
+          "value": 0,
+          "at_ms": 2200
+        },
+        {
+          "kind": "single_line",
+          "value": 32,
+          "at_ms": 2750
+        },
+        {
+          "kind": "single_line",
+          "value": 48,
+          "at_ms": 3300
+        },
+        {
+          "kind": "single_line",
+          "value": 56,
+          "at_ms": 3850
+        },
+        {
+          "kind": "single_line",
+          "value": 60,
+          "at_ms": 4400
+        },
+        {
+          "kind": "single_line",
+          "value": 62,
+          "at_ms": 4950
+        },
+        {
+          "kind": "single_line",
+          "value": 63,
+          "at_ms": 5500
+        }
+      ]
+    },
+    {
+      "chapter": "序卦",
+      "duration_ms": 8960,
+      "events": [
+        {
+          "kw": 1,
+          "value": 63,
+          "at_ms": 0
+        },
+        {
+          "kw": 2,
+          "value": 0,
+          "at_ms": 140
+        },
+        {
+          "kw": 3,
+          "value": 34,
+          "at_ms": 280
+        },
+        {
+          "kw": 4,
+          "value": 17,
+          "at_ms": 420
+        },
+        {
+          "kw": 5,
+          "value": 58,
+          "at_ms": 560
+        },
+        {
+          "kw": 6,
+          "value": 23,
+          "at_ms": 700
+        },
+        {
+          "kw": 7,
+          "value": 16,
+          "at_ms": 840
+        },
+        {
+          "kw": 8,
+          "value": 2,
+          "at_ms": 980
+        },
+        {
+          "kw": 9,
+          "value": 59,
+          "at_ms": 1120
+        },
+        {
+          "kw": 10,
+          "value": 55,
+          "at_ms": 1260
+        },
+        {
+          "kw": 11,
+          "value": 56,
+          "at_ms": 1400
+        },
+        {
+          "kw": 12,
+          "value": 7,
+          "at_ms": 1540
+        },
+        {
+          "kw": 13,
+          "value": 47,
+          "at_ms": 1680
+        },
+        {
+          "kw": 14,
+          "value": 61,
+          "at_ms": 1820
+        },
+        {
+          "kw": 15,
+          "value": 8,
+          "at_ms": 1960
+        },
+        {
+          "kw": 16,
+          "value": 4,
+          "at_ms": 2100
+        },
+        {
+          "kw": 17,
+          "value": 38,
+          "at_ms": 2240
+        },
+        {
+          "kw": 18,
+          "value": 25,
+          "at_ms": 2380
+        },
+        {
+          "kw": 19,
+          "value": 48,
+          "at_ms": 2520
+        },
+        {
+          "kw": 20,
+          "value": 3,
+          "at_ms": 2660
+        },
+        {
+          "kw": 21,
+          "value": 37,
+          "at_ms": 2800
+        },
+        {
+          "kw": 22,
+          "value": 41,
+          "at_ms": 2940
+        },
+        {
+          "kw": 23,
+          "value": 1,
+          "at_ms": 3080
+        },
+        {
+          "kw": 24,
+          "value": 32,
+          "at_ms": 3220
+        },
+        {
+          "kw": 25,
+          "value": 39,
+          "at_ms": 3360
+        },
+        {
+          "kw": 26,
+          "value": 57,
+          "at_ms": 3500
+        },
+        {
+          "kw": 27,
+          "value": 33,
+          "at_ms": 3640
+        },
+        {
+          "kw": 28,
+          "value": 30,
+          "at_ms": 3780
+        },
+        {
+          "kw": 29,
+          "value": 18,
+          "at_ms": 3920
+        },
+        {
+          "kw": 30,
+          "value": 45,
+          "at_ms": 4060
+        },
+        {
+          "kw": 31,
+          "value": 14,
+          "at_ms": 4200
+        },
+        {
+          "kw": 32,
+          "value": 28,
+          "at_ms": 4340
+        },
+        {
+          "kw": 33,
+          "value": 15,
+          "at_ms": 4480
+        },
+        {
+          "kw": 34,
+          "value": 60,
+          "at_ms": 4620
+        },
+        {
+          "kw": 35,
+          "value": 5,
+          "at_ms": 4760
+        },
+        {
+          "kw": 36,
+          "value": 40,
+          "at_ms": 4900
+        },
+        {
+          "kw": 37,
+          "value": 43,
+          "at_ms": 5040
+        },
+        {
+          "kw": 38,
+          "value": 53,
+          "at_ms": 5180
+        },
+        {
+          "kw": 39,
+          "value": 10,
+          "at_ms": 5320
+        },
+        {
+          "kw": 40,
+          "value": 20,
+          "at_ms": 5460
+        },
+        {
+          "kw": 41,
+          "value": 49,
+          "at_ms": 5600
+        },
+        {
+          "kw": 42,
+          "value": 35,
+          "at_ms": 5740
+        },
+        {
+          "kw": 43,
+          "value": 62,
+          "at_ms": 5880
+        },
+        {
+          "kw": 44,
+          "value": 31,
+          "at_ms": 6020
+        },
+        {
+          "kw": 45,
+          "value": 6,
+          "at_ms": 6160
+        },
+        {
+          "kw": 46,
+          "value": 24,
+          "at_ms": 6300
+        },
+        {
+          "kw": 47,
+          "value": 22,
+          "at_ms": 6440
+        },
+        {
+          "kw": 48,
+          "value": 26,
+          "at_ms": 6580
+        },
+        {
+          "kw": 49,
+          "value": 46,
+          "at_ms": 6720
+        },
+        {
+          "kw": 50,
+          "value": 29,
+          "at_ms": 6860
+        },
+        {
+          "kw": 51,
+          "value": 36,
+          "at_ms": 7000
+        },
+        {
+          "kw": 52,
+          "value": 9,
+          "at_ms": 7140
+        },
+        {
+          "kw": 53,
+          "value": 11,
+          "at_ms": 7280
+        },
+        {
+          "kw": 54,
+          "value": 52,
+          "at_ms": 7420
+        },
+        {
+          "kw": 55,
+          "value": 44,
+          "at_ms": 7560
+        },
+        {
+          "kw": 56,
+          "value": 13,
+          "at_ms": 7700
+        },
+        {
+          "kw": 57,
+          "value": 27,
+          "at_ms": 7840
+        },
+        {
+          "kw": 58,
+          "value": 54,
+          "at_ms": 7980
+        },
+        {
+          "kw": 59,
+          "value": 19,
+          "at_ms": 8120
+        },
+        {
+          "kw": 60,
+          "value": 50,
+          "at_ms": 8260
+        },
+        {
+          "kw": 61,
+          "value": 51,
+          "at_ms": 8400
+        },
+        {
+          "kw": 62,
+          "value": 12,
+          "at_ms": 8540
+        },
+        {
+          "kw": 63,
+          "value": 42,
+          "at_ms": 8680
+        },
+        {
+          "kw": 64,
+          "value": 21,
+          "at_ms": 8820
+        }
+      ]
+    },
+    {
+      "chapter": "消息",
+      "duration_ms": 5400,
+      "events": [
+        {
+          "value": 32,
+          "branch": "子",
+          "yang_count": 1,
+          "at_ms": 0
+        },
+        {
+          "value": 48,
+          "branch": "丑",
+          "yang_count": 2,
+          "at_ms": 450
+        },
+        {
+          "value": 56,
+          "branch": "寅",
+          "yang_count": 3,
+          "at_ms": 900
+        },
+        {
+          "value": 60,
+          "branch": "卯",
+          "yang_count": 4,
+          "at_ms": 1350
+        },
+        {
+          "value": 62,
+          "branch": "辰",
+          "yang_count": 5,
+          "at_ms": 1800
+        },
+        {
+          "value": 63,
+          "branch": "巳",
+          "yang_count": 6,
+          "at_ms": 2250
+        },
+        {
+          "value": 31,
+          "branch": "午",
+          "yang_count": 5,
+          "at_ms": 2700
+        },
+        {
+          "value": 15,
+          "branch": "未",
+          "yang_count": 4,
+          "at_ms": 3150
+        },
+        {
+          "value": 7,
+          "branch": "申",
+          "yang_count": 3,
+          "at_ms": 3600
+        },
+        {
+          "value": 3,
+          "branch": "酉",
+          "yang_count": 2,
+          "at_ms": 4050
+        },
+        {
+          "value": 1,
+          "branch": "戌",
+          "yang_count": 1,
+          "at_ms": 4500
+        },
+        {
+          "value": 0,
+          "branch": "亥",
+          "yang_count": 0,
+          "at_ms": 4950
+        }
+      ]
+    },
+    {
+      "chapter": "八宫",
+      "duration_ms": 8960,
+      "events": [
+        {
+          "value": 63,
+          "palace": "乾",
+          "stage": "本宫",
+          "at_ms": 0
+        },
+        {
+          "value": 31,
+          "palace": "乾",
+          "stage": "一世",
+          "at_ms": 140
+        },
+        {
+          "value": 15,
+          "palace": "乾",
+          "stage": "二世",
+          "at_ms": 280
+        },
+        {
+          "value": 7,
+          "palace": "乾",
+          "stage": "三世",
+          "at_ms": 420
+        },
+        {
+          "value": 3,
+          "palace": "乾",
+          "stage": "四世",
+          "at_ms": 560
+        },
+        {
+          "value": 1,
+          "palace": "乾",
+          "stage": "五世",
+          "at_ms": 700
+        },
+        {
+          "value": 5,
+          "palace": "乾",
+          "stage": "游魂",
+          "at_ms": 840
+        },
+        {
+          "value": 61,
+          "palace": "乾",
+          "stage": "归魂",
+          "at_ms": 980
+        },
+        {
+          "value": 36,
+          "palace": "震",
+          "stage": "本宫",
+          "at_ms": 1120
+        },
+        {
+          "value": 4,
+          "palace": "震",
+          "stage": "一世",
+          "at_ms": 1260
+        },
+        {
+          "value": 20,
+          "palace": "震",
+          "stage": "二世",
+          "at_ms": 1400
+        },
+        {
+          "value": 28,
+          "palace": "震",
+          "stage": "三世",
+          "at_ms": 1540
+        },
+        {
+          "value": 24,
+          "palace": "震",
+          "stage": "四世",
+          "at_ms": 1680
+        },
+        {
+          "value": 26,
+          "palace": "震",
+          "stage": "五世",
+          "at_ms": 1820
+        },
+        {
+          "value": 30,
+          "palace": "震",
+          "stage": "游魂",
+          "at_ms": 1960
+        },
+        {
+          "value": 38,
+          "palace": "震",
+          "stage": "归魂",
+          "at_ms": 2100
+        },
+        {
+          "value": 18,
+          "palace": "坎",
+          "stage": "本宫",
+          "at_ms": 2240
+        },
+        {
+          "value": 50,
+          "palace": "坎",
+          "stage": "一世",
+          "at_ms": 2380
+        },
+        {
+          "value": 34,
+          "palace": "坎",
+          "stage": "二世",
+          "at_ms": 2520
+        },
+        {
+          "value": 42,
+          "palace": "坎",
+          "stage": "三世",
+          "at_ms": 2660
+        },
+        {
+          "value": 46,
+          "palace": "坎",
+          "stage": "四世",
+          "at_ms": 2800
+        },
+        {
+          "value": 44,
+          "palace": "坎",
+          "stage": "五世",
+          "at_ms": 2940
+        },
+        {
+          "value": 40,
+          "palace": "坎",
+          "stage": "游魂",
+          "at_ms": 3080
+        },
+        {
+          "value": 16,
+          "palace": "坎",
+          "stage": "归魂",
+          "at_ms": 3220
+        },
+        {
+          "value": 9,
+          "palace": "艮",
+          "stage": "本宫",
+          "at_ms": 3360
+        },
+        {
+          "value": 41,
+          "palace": "艮",
+          "stage": "一世",
+          "at_ms": 3500
+        },
+        {
+          "value": 57,
+          "palace": "艮",
+          "stage": "二世",
+          "at_ms": 3640
+        },
+        {
+          "value": 49,
+          "palace": "艮",
+          "stage": "三世",
+          "at_ms": 3780
+        },
+        {
+          "value": 53,
+          "palace": "艮",
+          "stage": "四世",
+          "at_ms": 3920
+        },
+        {
+          "value": 55,
+          "palace": "艮",
+          "stage": "五世",
+          "at_ms": 4060
+        },
+        {
+          "value": 51,
+          "palace": "艮",
+          "stage": "游魂",
+          "at_ms": 4200
+        },
+        {
+          "value": 11,
+          "palace": "艮",
+          "stage": "归魂",
+          "at_ms": 4340
+        },
+        {
+          "value": 0,
+          "palace": "坤",
+          "stage": "本宫",
+          "at_ms": 4480
+        },
+        {
+          "value": 32,
+          "palace": "坤",
+          "stage": "一世",
+          "at_ms": 4620
+        },
+        {
+          "value": 48,
+          "palace": "坤",
+          "stage": "二世",
+          "at_ms": 4760
+        },
+        {
+          "value": 56,
+          "palace": "坤",
+          "stage": "三世",
+          "at_ms": 4900
+        },
+        {
+          "value": 60,
+          "palace": "坤",
+          "stage": "四世",
+          "at_ms": 5040
+        },
+        {
+          "value": 62,
+          "palace": "坤",
+          "stage": "五世",
+          "at_ms": 5180
+        },
+        {
+          "value": 58,
+          "palace": "坤",
+          "stage": "游魂",
+          "at_ms": 5320
+        },
+        {
+          "value": 2,
+          "palace": "坤",
+          "stage": "归魂",
+          "at_ms": 5460
+        },
+        {
+          "value": 27,
+          "palace": "巽",
+          "stage": "本宫",
+          "at_ms": 5600
+        },
+        {
+          "value": 59,
+          "palace": "巽",
+          "stage": "一世",
+          "at_ms": 5740
+        },
+        {
+          "value": 43,
+          "palace": "巽",
+          "stage": "二世",
+          "at_ms": 5880
+        },
+        {
+          "value": 35,
+          "palace": "巽",
+          "stage": "三世",
+          "at_ms": 6020
+        },
+        {
+          "value": 39,
+          "palace": "巽",
+          "stage": "四世",
+          "at_ms": 6160
+        },
+        {
+          "value": 37,
+          "palace": "巽",
+          "stage": "五世",
+          "at_ms": 6300
+        },
+        {
+          "value": 33,
+          "palace": "巽",
+          "stage": "游魂",
+          "at_ms": 6440
+        },
+        {
+          "value": 25,
+          "palace": "巽",
+          "stage": "归魂",
+          "at_ms": 6580
+        },
+        {
+          "value": 45,
+          "palace": "离",
+          "stage": "本宫",
+          "at_ms": 6720
+        },
+        {
+          "value": 13,
+          "palace": "离",
+          "stage": "一世",
+          "at_ms": 6860
+        },
+        {
+          "value": 29,
+          "palace": "离",
+          "stage": "二世",
+          "at_ms": 7000
+        },
+        {
+          "value": 21,
+          "palace": "离",
+          "stage": "三世",
+          "at_ms": 7140
+        },
+        {
+          "value": 17,
+          "palace": "离",
+          "stage": "四世",
+          "at_ms": 7280
+        },
+        {
+          "value": 19,
+          "palace": "离",
+          "stage": "五世",
+          "at_ms": 7420
+        },
+        {
+          "value": 23,
+          "palace": "离",
+          "stage": "游魂",
+          "at_ms": 7560
+        },
+        {
+          "value": 47,
+          "palace": "离",
+          "stage": "归魂",
+          "at_ms": 7700
+        },
+        {
+          "value": 54,
+          "palace": "兑",
+          "stage": "本宫",
+          "at_ms": 7840
+        },
+        {
+          "value": 22,
+          "palace": "兑",
+          "stage": "一世",
+          "at_ms": 7980
+        },
+        {
+          "value": 6,
+          "palace": "兑",
+          "stage": "二世",
+          "at_ms": 8120
+        },
+        {
+          "value": 14,
+          "palace": "兑",
+          "stage": "三世",
+          "at_ms": 8260
+        },
+        {
+          "value": 10,
+          "palace": "兑",
+          "stage": "四世",
+          "at_ms": 8400
+        },
+        {
+          "value": 8,
+          "palace": "兑",
+          "stage": "五世",
+          "at_ms": 8540
+        },
+        {
+          "value": 12,
+          "palace": "兑",
+          "stage": "游魂",
+          "at_ms": 8680
+        },
+        {
+          "value": 52,
+          "palace": "兑",
+          "stage": "归魂",
+          "at_ms": 8820
+        }
+      ]
+    }
+  ]
+}
